@@ -94,7 +94,6 @@ Current dataset: seed 20261126, reference/end date 2026-11-01, Massachusetts, 17
 ## Open decisions for the user
 - Claude Code: approve the `fhir-scoped` project server in an interactive `claude` session to finish the
   live connection check (currently "Pending approval").
-- Repo name and `git init`; `gh` CLI is not installed.
 
 ## Next
 Phase 8: packaging and write-up (after Phase 7 approval).

@@ -369,6 +369,14 @@ approves the phase it belongs to. Evidence for factual claims is in `docs/phase0
 - **Alternative rejected:** fixing it only in the agent (bare ids in the launch context). Any MCP client may
   send the `source` form; refusing it gains no security because the stripped id is checked the same way.
 
+## D-039 Public repository and code license
+- **Status:** Approved by the user 2026-12-03
+- Repository: https://github.com/omkarb40/FIHR (public), branch `main`. Code license: MIT. Data stays out
+  of git (`data/` is ignored): Synthea output, grant tokens, DDInter files and DDInter-derived pair data.
+- Before the first commit every staged file was scanned for grant-token values, API-key patterns, DDInter
+  ids and the local username; one hit (absolute paths in `explore/results/*.json`) was fixed by recording
+  repo-relative script paths.
+
 ## D-012 Supporting libraries
 - **Status:** Approved (Phase 0)
 - httpx (sync and async HTTP, timeouts), pydantic v2 (domain models, also what MCP uses),

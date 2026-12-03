@@ -162,4 +162,4 @@ grader's own hand-checks: [docs/evaluation.md](docs/evaluation.md). Numbers belo
 
 ## License
 
-No license has been chosen for the code yet.
+Code: [MIT](LICENSE). Third-party data keeps its own terms (DDInter: CC BY-NC-SA 4.0, not included).
