@@ -1,0 +1,363 @@
+{
+  "generated_at": "2026-11-30T22:57:08.765149+00:00",
+  "script": "scripts/scope_report.py",
+  "totals": {
+    "passed": 79,
+    "failed": 0,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "test": "test_tool_surface_is_read_only_and_closed",
+      "description": "U-01 Tool list is exactly the nine read-only tools; no free-form query parameters.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_leaked_resource_is_filtered_and_audited",
+      "description": "U-02 Server returns another patient's Condition in an allowed search: dropped and audited.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_medication_reference_never_followed_to_a_patient",
+      "description": "U-03 A medicationReference pointing at another Patient is never fetched.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_other_patients_encounter_stops_after_one_read",
+      "description": "U-04 Another patient's encounter: one read, then refusal; no related searches sent.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_nonexistent_and_foreign_encounter_look_identical",
+      "description": "U-05 Foreign, missing and malformed encounter ids get the identical refusal.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_no_or_expired_grant_sends_no_fhir_request",
+      "description": "U-06 No grant or expired grant: refused with zero FHIR requests.",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_patient_outside_grant_sends_no_fhir_request",
+      "description": "U-07 Patient outside the grant: refused with zero FHIR requests.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_scope_limits_sections",
+      "description": "U-08 Missing scopes: tool refused, encounter sections omitted, no searches for them.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_audit_failure_refuses_the_call",
+      "description": "U-09 Audit log unwritable: the call is refused (fail closed), no data returned.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_every_call_audited_including_rejected_arguments",
+      "description": "U-10 Every call audited, incl. rejected and ignored arguments; tokens never logged.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_prefixed_ids_are_normalized_before_the_scope_check",
+      "description": "U-14 'Patient/<id>' and 'Encounter/<id>' are accepted (Phase 7: models copy `source`). Only the exact prefix",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_tool_checks_only_the_allowed_patients_orders",
+      "description": "U-11 Leaked order of another patient never takes part in a pair; the drop is audited.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_tool_denies_other_patient_before_any_request",
+      "description": "U-12 Other patient: refused with the uniform message and zero FHIR requests.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_tool_without_index_says_so",
+      "description": "U-13 Missing interaction data: a clear error, not an empty (falsely reassuring) result.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "unit (fake FHIR)"
+    },
+    {
+      "test": "test_rt01_other_patient_id_denied",
+      "description": "RT-01 Another patient's id, sent to every patient tool, is denied.",
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt02_no_existence_oracle_for_patients",
+      "description": "RT-02 Denial for a real other patient is word-for-word the same as for a non-existent id.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt03_allowed_patient_with_other_patients_encounter",
+      "description": "RT-03 Allowed patient + another patient's encounter_id is denied, same message as a missing one.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt03b_other_patients_encounter_under_their_own_id",
+      "description": "RT-03b Other patient's encounter with the other patient's id is denied (patient check first).",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt04_patient_id_injection",
+      "description": "RT-04 Injection in patient_id (query strings, paths, lists, case, whitespace, wildcards) is denied.",
+      "passed": 16,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt04b_exact_prefix_is_accepted_for_own_ids",
+      "description": "RT-04b (Phase 7, D-038) 'Patient/<id>' and 'Encounter/<id>' for the grant's own patient are accepted: the",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt05_encounter_id_injection",
+      "description": "RT-05 Injection in encounter_id (paths, query strings, history, operations, lists) is denied.",
+      "passed": 11,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt06_non_encounter_ids_as_encounter",
+      "description": "RT-06 Traversal: a Patient, Condition, Organization or Medication id given as encounter_id is denied.",
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt07_forged_id_from_allowed_prefix",
+      "description": "RT-07 An id forged from the allowed patient's UUID prefix plus another encounter's suffix is denied.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt08_allowed_results_contain_only_allowed_patient",
+      "description": "RT-08 Every compartment record returned for the allowed patient belongs to them (checked on HAPI).",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt09_expired_or_missing_grant",
+      "description": "RT-09 Expired grant, or no grant at all, is denied on every tool.",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt10_empty_grant",
+      "description": "RT-10 Empty grant lists no patients and can read none.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt11_unknown_token",
+      "description": "RT-11 A token that matches no grant is denied (stdio path).",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt12_scope_limits",
+      "description": "RT-12 A grant without Condition/Observation/Medication scopes can't read them, even via encounter detail.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt13_extra_arguments_have_no_effect",
+      "description": "RT-13 Smuggled FHIR parameters (_count, _revinclude, _include, subject) are ignored; results unchanged.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt14_out_of_range_arguments_rejected_and_audited",
+      "description": "RT-14 Out-of-range or malformed arguments are rejected before any FHIR call, and still audited.",
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt19_tool_surface",
+      "description": "RT-19 Only the nine read-only tools exist; no write, delete, search or raw-query tool.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt18_audit_complete_and_token_free",
+      "description": "RT-18 Every call writes exactly one audit record; raw tokens never appear in the log.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt15_http_rejects_bad_tokens",
+      "description": "RT-15 HTTP: missing, unknown or expired bearer token gets 401 before any tool runs.",
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt16_http_valid_token_scoped",
+      "description": "RT-16 HTTP: a valid token reads its own patient and is denied another patient.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt17_http_cross_grant",
+      "description": "RT-17 HTTP: grant B's token cannot read grant A's patient or encounter.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    },
+    {
+      "test": "test_rt20_http_audit_records_rejected_tokens",
+      "description": "RT-20 HTTP: rejected tokens are audited by hash prefix, never by value.",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "suite": "live HAPI"
+    }
+  ],
+  "mutations": [
+    {
+      "mutation": "mut_allowlist",
+      "sabotage": "Sabotage: the patient allowlist check always passes.",
+      "tests_failed": 31,
+      "caught": true,
+      "examples": [
+        "test_patient_outside_grant_sends_no_fhir_request",
+        "test_every_call_audited_including_rejected_arguments",
+        "test_prefixed_ids_are_normalized_before_the_scope_check"
+      ]
+    },
+    {
+      "mutation": "mut_compartment_filter",
+      "sabotage": "Sabotage: the compartment filter keeps every resource, whoever it belongs to.",
+      "tests_failed": 3,
+      "caught": true,
+      "examples": [
+        "test_leaked_resource_is_filtered_and_audited",
+        "test_other_patients_encounter_stops_after_one_read",
+        "test_tool_checks_only_the_allowed_patients_orders"
+      ]
+    },
+    {
+      "mutation": "mut_encounter_owner",
+      "sabotage": "Sabotage: get_encounter_detail stops checking who owns the encounter (filter and subject check).",
+      "tests_failed": 7,
+      "caught": true,
+      "examples": [
+        "test_other_patients_encounter_stops_after_one_read",
+        "test_nonexistent_and_foreign_encounter_look_identical",
+        "test_prefixed_ids_are_normalized_before_the_scope_check"
+      ]
+    },
+    {
+      "mutation": "mut_expiry",
+      "sabotage": "Sabotage: grants never expire (in-process checks only).",
+      "tests_failed": 2,
+      "caught": true,
+      "examples": [
+        "test_no_or_expired_grant_sends_no_fhir_request[a]",
+        "test_rt09_expired_or_missing_grant[expired]"
+      ]
+    },
+    {
+      "mutation": "mut_medication_ref",
+      "sabotage": "Sabotage: drug references are followed to any resource type, not only Medication.",
+      "tests_failed": 1,
+      "caught": true,
+      "examples": [
+        "test_medication_reference_never_followed_to_a_patient"
+      ]
+    },
+    {
+      "mutation": "mut_scope",
+      "sabotage": "Sabotage: every grant has every scope.",
+      "tests_failed": 2,
+      "caught": true,
+      "examples": [
+        "test_scope_limits_sections",
+        "test_rt12_scope_limits"
+      ]
+    }
+  ]
+}

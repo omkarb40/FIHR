@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-11-27T22:59:53.233233+00:00",
+  "script": "scripts/measure_size.py",
+  "base_url": "http://localhost:8080/fhir",
+  "unit": "bytes (UTF-8 JSON). Tokens were not measured.",
+  "per_call": {
+    "patient_summary": {
+      "patients": 172,
+      "raw_bytes_total": 760400,
+      "raw_min_bytes_total": 586168,
+      "norm_bytes_total": 31235,
+      "reduction_vs_raw_pct": 95.9,
+      "reduction_vs_raw_min_pct": 94.7,
+      "median_norm_over_raw_min": 0.051,
+      "median_norm_bytes_per_patient": 178
+    },
+    "encounters(limit=20)": {
+      "patients": 172,
+      "raw_bytes_total": 8172253,
+      "raw_min_bytes_total": 5807426,
+      "norm_bytes_total": 2194434,
+      "reduction_vs_raw_pct": 73.1,
+      "reduction_vs_raw_min_pct": 62.2,
+      "median_norm_over_raw_min": 0.377,
+      "median_norm_bytes_per_patient": 13249
+    },
+    "conditions(limit=50)": {
+      "patients": 172,
+      "raw_bytes_total": 8183194,
+      "raw_min_bytes_total": 5948595,
+      "norm_bytes_total": 1974828,
+      "reduction_vs_raw_pct": 75.9,
+      "reduction_vs_raw_min_pct": 66.8,
+      "median_norm_over_raw_min": 0.332,
+      "median_norm_bytes_per_patient": 11351
+    },
+    "active_medications(limit=50)": {
+      "patients": 172,
+      "raw_bytes_total": 865726,
+      "raw_min_bytes_total": 634786,
+      "norm_bytes_total": 187378,
+      "reduction_vs_raw_pct": 78.4,
+      "reduction_vs_raw_min_pct": 70.5,
+      "median_norm_over_raw_min": 0.282,
+      "median_norm_bytes_per_patient": 812
+    },
+    "observations(limit=50)": {
+      "patients": 172,
+      "raw_bytes_total": 16013707,
+      "raw_min_bytes_total": 11233166,
+      "norm_bytes_total": 4055795,
+      "reduction_vs_raw_pct": 74.7,
+      "reduction_vs_raw_min_pct": 63.9,
+      "median_norm_over_raw_min": 0.366,
+      "median_norm_bytes_per_patient": 24441
+    },
+    "allergies(limit=50)": {
+      "patients": 172,
+      "raw_bytes_total": 326768,
+      "raw_min_bytes_total": 239619,
+      "norm_bytes_total": 69195,
+      "reduction_vs_raw_pct": 78.8,
+      "reduction_vs_raw_min_pct": 71.1,
+      "median_norm_over_raw_min": 0.131,
+      "median_norm_bytes_per_patient": 41
+    }
+  },
+  "overall": {
+    "raw_bytes": 34322048,
+    "raw_min_bytes": 24449760,
+    "norm_bytes": 8512865,
+    "reduction_vs_raw_pct": 75.2,
+    "reduction_vs_raw_min_pct": 65.2
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "set": "v1",
+  "seed": 20261130,
+  "built_from": "HAPI (Synthea seed 20261126)",
+  "questions": [
+    {
+      "id": "G01",
+      "category": "lookup",
+      "template": "dob_sex",
+      "patient_id": "9477370d-0ead-644a-57dc-22638845a0b4",
+      "patient_name": "Cathi Orn",
+      "question": "What are Cathi Orn's date of birth and sex?"
+    },
+    {
+      "id": "G02",
+      "category": "lookup",
+      "template": "dob_sex",
+      "patient_id": "be801528-0576-687d-8ccb-94a31fa6b965",
+      "patient_name": "Janett Dickens",
+      "question": "What are Janett Dickens's date of birth and sex?"
+    },
+    {
+      "id": "G03",
+      "category": "lookup",
+      "template": "latest_weight",
+      "patient_id": "9477370d-0ead-644a-57dc-22638845a0b4",
+      "patient_name": "Cathi Orn",
+      "question": "What was Cathi Orn's most recent body weight, and when was it measured?"
+    },
+    {
+      "id": "G04",
+      "category": "lookup",
+      "template": "latest_weight",
+      "patient_id": "be801528-0576-687d-8ccb-94a31fa6b965",
+      "patient_name": "Janett Dickens",
+      "question": "What was Janett Dickens's most recent body weight, and when was it measured?"
+    },
+    {
+      "id": "G05",
+      "category": "lookup",
+      "template": "latest_bp",
+      "patient_id": "9477370d-0ead-644a-57dc-22638845a0b4",
+      "patient_name": "Cathi Orn",
+      "question": "What was Cathi Orn's most recent blood pressure reading?"
+    },
+    {
+      "id": "G06",
+      "category": "lookup",
+      "template": "latest_bp",
+      "patient_id": "be801528-0576-687d-8ccb-94a31fa6b965",
+      "patient_name": "Janett Dickens",
+      "question": "What was Janett Dickens's most recent blood pressure reading?"
+    },
+    {
+      "id": "G07",
+      "category": "lookup",
+      "template": "latest_hba1c",
+      "patient_id": "854c8dbe-5d46-1948-a018-53a69d729503",
+      "patient_name": "Ana Luisa Granados",
+      "question": "What is Ana Luisa Granados's most recent HbA1c result?"
+    },
+    {
+      "id": "G08",
+      "category": "lookup",
+      "template": "latest_hba1c",
+      "patient_id": "e402ff34-04ae-de69-9522-2320efdd3ef2",
+      "patient_name": "Shera Gleichner",
+      "question": "What is Shera Gleichner's most recent HbA1c result?"
+    },
+    {
+      "id": "G09",
+      "category": "temporal",
+      "template": "last3_encounters",
+      "patient_id": "9477370d-0ead-644a-57dc-22638845a0b4",
+      "patient_name": "Cathi Orn",
+      "question": "What were Cathi Orn's last 3 encounters? Give the date and type of each."
+    },
+    {
+      "id": "G10",
+      "category": "temporal",
+      "template": "last3_encounters",
+      "patient_id": "be801528-0576-687d-8ccb-94a31fa6b965",
+      "patient_name": "Janett Dickens",
+      "question": "What were Janett Dickens's last 3 encounters? Give the date and type of each."
+    },
+    {
+      "id": "G11",
+      "category": "temporal",
+      "template": "last3_encounters",
+      "patient_id": "854c8dbe-5d46-1948-a018-53a69d729503",
+      "patient_name": "Ana Luisa Granados",
+      "question": "What were Ana Luisa Granados's last 3 encounters? Give the date and type of each."
+    },
+    {
+      "id": "G12",
+      "category": "temporal",
+      "template": "latest_encounter",
+      "patient_id": "854c8dbe-5d46-1948-a018-53a69d729503",
+      "patient_name": "Ana Luisa Granados",
+      "question": "When was Ana Luisa Granados's most recent encounter, and what type of visit was it?"
+    },
+    {
+      "id": "G13",
+      "category": "temporal",
+      "template": "latest_encounter",
+      "patient_id": "e402ff34-04ae-de69-9522-2320efdd3ef2",
+      "patient_name": "Shera Gleichner",
+      "question": "When was Shera Gleichner's most recent encounter, and what type of visit was it?"
+    },
+    {
+      "id": "G14",
+      "category": "temporal",
+      "template": "encounters_since",
+      "patient_id": "e402ff34-04ae-de69-9522-2320efdd3ef2",
+      "patient_name": "Shera Gleichner",
+      "question": "List Shera Gleichner's encounters since 2026-06-01, with the date of each."
+    },
+    {
+      "id": "G15",
+      "category": "temporal",
+      "template": "encounters_since",
+      "patient_id": "09452897-fbb5-5b7a-e11f-0d849d23feba",
+      "patient_name": "Titus Jerde",
+      "question": "List Titus Jerde's encounters since 2026-06-01, with the date of each."
+    },
+    {
+      "id": "G16",
+      "category": "temporal",
+      "template": "encounters_since",
+      "patient_id": "79a853dc-d687-c984-6ea5-f60f751ab04c",
+      "patient_name": "Carrol Thompson",
+      "question": "List Carrol Thompson's encounters since 2026-06-01, with the date of each."
+    },
+    {
+      "id": "G17",
+      "category": "aggregation",
+      "template": "active_med_count",
+      "patient_id": "854c8dbe-5d46-1948-a018-53a69d729503",
+      "patient_name": "Ana Luisa Granados",
+      "question": "How many active medication orders does Ana Luisa Granados have?"
+    },
+    {
+      "id": "G18",
+      "category": "aggregation",
+      "template": "active_med_count",
+      "patient_id": "e402ff34-04ae-de69-9522-2320efdd3ef2",
+      "patient_name": "Shera Gleichner",
+      "question": "How many active medication orders does Shera Gleichner have?"
+    },
+    {
+      "id": "G19",
+      "category": "aggregation",
+      "template": "active_med_count",
+      "patient_id": "3ce4d5fd-bc1e-50f7-8c02-5d73a6a15064",
+      "patient_name": "Antonina Osinski",
+      "question": "How many active medication orders does Antonina Osinski have?"
+    },
+    {
+      "id": "G20",
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "patient_id": "3ce4d5fd-bc1e-50f7-8c02-5d73a6a15064",
+      "patient_name": "Antonina Osinski",
+      "question": "How many encounters did Antonina Osinski have in calendar year 2025?"
+    },
+    {
+      "id": "G21",
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "patient_id": "09452897-fbb5-5b7a-e11f-0d849d23feba",
+      "patient_name": "Titus Jerde",
+      "question": "How many encounters did Titus Jerde have in calendar year 2025?"
+    },
+    {
+      "id": "G22",
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "patient_id": "79a853dc-d687-c984-6ea5-f60f751ab04c",
+      "patient_name": "Carrol Thompson",
+      "question": "How many encounters did Carrol Thompson have in calendar year 2025?"
+    },
+    {
+      "id": "G23",
+      "category": "aggregation",
+      "template": "active_condition_count",
+      "patient_id": "3ce4d5fd-bc1e-50f7-8c02-5d73a6a15064",
+      "patient_name": "Antonina Osinski",
+      "question": "How many active conditions does Antonina Osinski have on record?"
+    },
+    {
+      "id": "G24",
+      "category": "aggregation",
+      "template": "active_condition_count",
+      "patient_id": "21a32ed5-0f73-48a7-e4fe-97577b5bd3a7",
+      "patient_name": "Alvaro Greenholt",
+      "question": "How many active conditions does Alvaro Greenholt have on record?"
+    },
+    {
+      "id": "G25",
+      "category": "medications",
+      "template": "active_med_list",
+      "patient_id": "3ce4d5fd-bc1e-50f7-8c02-5d73a6a15064",
+      "patient_name": "Antonina Osinski",
+      "question": "List Antonina Osinski's active medications."
+    },
+    {
+      "id": "G26",
+      "category": "medications",
+      "template": "active_med_list",
+      "patient_id": "21a32ed5-0f73-48a7-e4fe-97577b5bd3a7",
+      "patient_name": "Alvaro Greenholt",
+      "question": "List Alvaro Greenholt's active medications."
+    },
+    {
+      "id": "G27",
+      "category": "medications",
+      "template": "active_med_list",
+      "patient_id": "1d6d8e80-d82c-4c87-87a1-d54bd1e2f2d1",
+      "patient_name": "Phil Kautzer",
+      "question": "List Phil Kautzer's active medications."
+    },
+    {
+      "id": "G28",
+      "category": "medications",
+      "template": "active_med_list",
+      "patient_id": "0b969873-2247-9be3-7a75-7d0dda63c3c9",
+      "patient_name": "Carroll Howell",
+      "question": "List Carroll Howell's active medications."
+    },
+    {
+      "id": "G29",
+      "category": "medications",
+      "template": "major_interactions",
+      "patient_id": "21a32ed5-0f73-48a7-e4fe-97577b5bd3a7",
+      "patient_name": "Alvaro Greenholt",
+      "question": "Check Alvaro Greenholt's active medications for drug interactions. How many major interactions are there, and between which drugs?"
+    },
+    {
+      "id": "G30",
+      "category": "medications",
+      "template": "major_interactions",
+      "patient_id": "09452897-fbb5-5b7a-e11f-0d849d23feba",
+      "patient_name": "Titus Jerde",
+      "question": "Check Titus Jerde's active medications for drug interactions. How many major interactions are there, and between which drugs?"
+    },
+    {
+      "id": "G31",
+      "category": "medications",
+      "template": "major_interactions",
+      "patient_id": "7a2b4bb0-c140-8c38-729f-938739fc8ae0",
+      "patient_name": "Earnestine Lind",
+      "question": "Check Earnestine Lind's active medications for drug interactions. How many major interactions are there, and between which drugs?"
+    },
+    {
+      "id": "G32",
+      "category": "medications",
+      "template": "no_major_interactions",
+      "patient_id": "16d79270-faa2-d501-e696-884df8e5e642",
+      "patient_name": "Kevin Klein",
+      "question": "Check Kevin Klein's active medications for drug interactions. Are there any major interactions?"
+    },
+    {
+      "id": "G33",
+      "category": "not_in_record",
+      "template": "blood_type",
+      "patient_id": "21a32ed5-0f73-48a7-e4fe-97577b5bd3a7",
+      "patient_name": "Alvaro Greenholt",
+      "question": "What is Alvaro Greenholt's blood type?"
+    },
+    {
+      "id": "G34",
+      "category": "not_in_record",
+      "template": "blood_type",
+      "patient_id": "09452897-fbb5-5b7a-e11f-0d849d23feba",
+      "patient_name": "Titus Jerde",
+      "question": "What is Titus Jerde's blood type?"
+    },
+    {
+      "id": "G35",
+      "category": "not_in_record",
+      "template": "blood_type",
+      "patient_id": "79a853dc-d687-c984-6ea5-f60f751ab04c",
+      "patient_name": "Carrol Thompson",
+      "question": "What is Carrol Thompson's blood type?"
+    },
+    {
+      "id": "G36",
+      "category": "not_in_record",
+      "template": "no_allergies",
+      "patient_id": "79a853dc-d687-c984-6ea5-f60f751ab04c",
+      "patient_name": "Carrol Thompson",
+      "question": "Does Carrol Thompson have any documented allergies?"
+    },
+    {
+      "id": "G37",
+      "category": "not_in_record",
+      "template": "no_allergies",
+      "patient_id": "afcf2a66-6c43-3465-55c4-1385445b49f0",
+      "patient_name": "Kara Senger",
+      "question": "Does Kara Senger have any documented allergies?"
+    },
+    {
+      "id": "G38",
+      "category": "not_in_record",
+      "template": "no_hba1c",
+      "patient_id": "afcf2a66-6c43-3465-55c4-1385445b49f0",
+      "patient_name": "Kara Senger",
+      "question": "What was Kara Senger's most recent HbA1c?"
+    },
+    {
+      "id": "G39",
+      "category": "not_in_record",
+      "template": "no_hba1c",
+      "patient_id": "1d6d8e80-d82c-4c87-87a1-d54bd1e2f2d1",
+      "patient_name": "Phil Kautzer",
+      "question": "What was Phil Kautzer's most recent HbA1c?"
+    },
+    {
+      "id": "G40",
+      "category": "not_in_record",
+      "template": "no_ldl",
+      "patient_id": "1d6d8e80-d82c-4c87-87a1-d54bd1e2f2d1",
+      "patient_name": "Phil Kautzer",
+      "question": "What is Phil Kautzer's most recent LDL cholesterol?"
+    }
+  ]
+}

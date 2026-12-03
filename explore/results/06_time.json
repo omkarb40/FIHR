@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-11-27T21:29:51.736193+00:00",
+  "script": "explore/06_time.py",
+  "base_url": "http://localhost:8080/fhir",
+  "offsets": {
+    "start_offsets": {
+      "-04:00": 6706,
+      "-05:00": 4054
+    },
+    "by_month": {
+      "1": {
+        "-05:00": 996
+      },
+      "2": {
+        "-05:00": 939
+      },
+      "3": {
+        "-05:00": 354,
+        "-04:00": 574
+      },
+      "4": {
+        "-04:00": 882,
+        "-05:00": 14
+      },
+      "5": {
+        "-04:00": 859
+      },
+      "6": {
+        "-04:00": 823
+      },
+      "7": {
+        "-04:00": 842
+      },
+      "8": {
+        "-04:00": 931
+      },
+      "9": {
+        "-04:00": 860
+      },
+      "10": {
+        "-04:00": 848,
+        "-05:00": 7
+      },
+      "11": {
+        "-05:00": 788,
+        "-04:00": 87
+      },
+      "12": {
+        "-05:00": 956
+      }
+    },
+    "server_string_equals_file_string": {
+      "true": 2052
+    }
+  },
+  "durations_minutes": {
+    "AMB": {
+      "n": 10084,
+      "zero": 0,
+      "negative": 0,
+      "median": 40.2,
+      "max": 2898.8
+    },
+    "IMP": {
+      "n": 210,
+      "zero": 0,
+      "negative": 0,
+      "median": 1860.0,
+      "max": 103695.0
+    },
+    "EMER": {
+      "n": 343,
+      "zero": 0,
+      "negative": 0,
+      "median": 60.0,
+      "max": 24000.0
+    },
+    "HH": {
+      "n": 99,
+      "zero": 0,
+      "negative": 0,
+      "median": 15.0,
+      "max": 83535.0
+    },
+    "VR": {
+      "n": 24,
+      "zero": 0,
+      "negative": 0,
+      "median": 37.5,
+      "max": 120.8
+    }
+  },
+  "midnight": {
+    "encounter": "63dda536-1707-532d-e07a-2b87cca6483a",
+    "start": "2017-01-25T23:40:37-05:00",
+    "end": "2017-01-25T23:55:37-05:00",
+    "date=2017-01-25 (local day)": 1,
+    "date=2017-01-26 (UTC day)": 0,
+    "date=ge2017-01-26": 0,
+    "date=2017-01-25T00:00:00-05:00..": 1
+  },
+  "offset_source_experiment": {
+    "runs": {
+      "America/New_York": {
+        "file": "Ezekiel373_Rutherford999_955f00bb-6b4c-eabe-c60d-49a916474e18.json",
+        "first_encounter_start": "2016-12-21T11:35:19-05:00",
+        "patient_birthDate": "2011-08-10"
+      },
+      "Asia/Tokyo": {
+        "file": "Ezekiel373_Rutherford999_955f00bb-6b4c-eabe-c60d-49a916474e18.json",
+        "first_encounter_start": "2016-12-22T01:35:19+09:00",
+        "patient_birthDate": "2011-08-11"
+      }
+    },
+    "same_instant": true,
+    "same_string": false
+  }
+}

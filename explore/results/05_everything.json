@@ -1,0 +1,185 @@
+{
+  "generated_at": "2026-11-27T21:29:24.578914+00:00",
+  "script": "explore/05_everything.py",
+  "base_url": "http://localhost:8080/fhir",
+  "patients": [
+    {
+      "patient": "abc1ed3c-158b-66e2-109d-9b85a30af86e",
+      "pages_at__count_1000": 1,
+      "returned": 355,
+      "expected_from_bundle": 346,
+      "missing_by_type": {},
+      "extra_by_type": {
+        "Organization": 3,
+        "Location": 3,
+        "Practitioner": 3
+      },
+      "duplicates": 0,
+      "other_patients_reachable": [],
+      "references_to_other_patients_by_type": {}
+    },
+    {
+      "patient": "b10d8f4c-42ec-72e6-8b53-04ef68f9c518",
+      "pages_at__count_1000": 1,
+      "returned": 630,
+      "expected_from_bundle": 614,
+      "missing_by_type": {},
+      "extra_by_type": {
+        "Organization": 5,
+        "Location": 6,
+        "Practitioner": 5
+      },
+      "duplicates": 0,
+      "other_patients_reachable": [],
+      "references_to_other_patients_by_type": {}
+    },
+    {
+      "patient": "c10d8b10-6b7a-6324-1769-f67b1712b7f5",
+      "pages_at__count_1000": 1,
+      "returned": 941,
+      "expected_from_bundle": 926,
+      "missing_by_type": {},
+      "extra_by_type": {
+        "Organization": 5,
+        "Location": 5,
+        "Practitioner": 5
+      },
+      "duplicates": 0,
+      "other_patients_reachable": [],
+      "references_to_other_patients_by_type": {}
+    },
+    {
+      "patient": "d77c6a36-b192-aeb7-8b9a-58e8a5a61bef",
+      "pages_at__count_1000": 2,
+      "returned": 1323,
+      "expected_from_bundle": 1302,
+      "missing_by_type": {},
+      "extra_by_type": {
+        "Organization": 7,
+        "Location": 7,
+        "Practitioner": 7
+      },
+      "duplicates": 0,
+      "other_patients_reachable": [],
+      "references_to_other_patients_by_type": {}
+    },
+    {
+      "patient": "90b1f375-e677-d4f9-b69c-4ff8367be90f",
+      "pages_at__count_1000": 14,
+      "returned": 13681,
+      "expected_from_bundle": 14070,
+      "missing_by_type": {
+        "Medication": 401
+      },
+      "extra_by_type": {
+        "Practitioner": 4,
+        "Organization": 4,
+        "Location": 4
+      },
+      "duplicates": 0,
+      "other_patients_reachable": [],
+      "references_to_other_patients_by_type": {}
+    }
+  ],
+  "default_page": {
+    "entries_first_page": 20,
+    "has_next": true,
+    "total_present": false
+  },
+  "type_level_everything": {
+    "status": 200,
+    "entries": 50,
+    "distinct_patients_in_first_page": 50,
+    "has_next": true
+  },
+  "id_prefix": {
+    "by_type": {
+      "AllergyIntolerance": {
+        "shares_patient_prefix": 167
+      },
+      "CarePlan": {
+        "shares_patient_prefix": 532
+      },
+      "CareTeam": {
+        "other": 532
+      },
+      "Claim": {
+        "shares_patient_prefix": 19195
+      },
+      "Condition": {
+        "shares_patient_prefix": 5932
+      },
+      "Device": {
+        "shares_patient_prefix": 232
+      },
+      "DiagnosticReport": {
+        "shares_patient_prefix": 9299,
+        "other": 10760
+      },
+      "DocumentReference": {
+        "other": 10760
+      },
+      "Encounter": {
+        "shares_patient_prefix": 10760
+      },
+      "ExplanationOfBenefit": {
+        "other": 19195
+      },
+      "ImagingStudy": {
+        "shares_patient_prefix": 185
+      },
+      "Immunization": {
+        "shares_patient_prefix": 2544
+      },
+      "Medication": {
+        "other": 2999
+      },
+      "MedicationAdministration": {
+        "other": 2999
+      },
+      "MedicationRequest": {
+        "shares_patient_prefix": 8435
+      },
+      "Observation": {
+        "shares_patient_prefix": 87900
+      },
+      "Procedure": {
+        "shares_patient_prefix": 21536
+      },
+      "Provenance": {
+        "other": 172
+      },
+      "SupplyDelivery": {
+        "shares_patient_prefix": 1265
+      }
+    },
+    "patients": 172,
+    "distinct_patient_prefixes": 172
+  },
+  "medication_in_everything": [
+    {
+      "patient": "3060fbd4-36e3-674b-2475-bd4b25561e19",
+      "in_bundle": 1,
+      "in_everything": 1,
+      "with__type=Medication": 0
+    },
+    {
+      "patient": "3a4566f7-0f2e-50ed-352e-7fbf043bd06f",
+      "in_bundle": 4,
+      "in_everything": 4,
+      "with__type=Medication": 0
+    },
+    {
+      "patient": "de3c7a68-a1ed-272c-6fa8-a9b6823ac475",
+      "in_bundle": 469,
+      "in_everything": 85,
+      "with__type=Medication": 0
+    },
+    {
+      "patient": "90b1f375-e677-d4f9-b69c-4ff8367be90f",
+      "in_bundle": 401,
+      "in_everything": 0,
+      "with__type=Medication": 0
+    }
+  ]
+}

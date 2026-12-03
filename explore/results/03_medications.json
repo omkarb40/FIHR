@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-11-27T21:28:29.712402+00:00",
+  "script": "explore/03_medications.py",
+  "base_url": "http://localhost:8080/fhir",
+  "counts": {
+    "MedicationRequest": 8435,
+    "MedicationStatement": 0,
+    "MedicationDispense": 0,
+    "MedicationAdministration": 2999,
+    "Medication": 2999
+  },
+  "medication_request": {
+    "status": {
+      "active": 451,
+      "completed": 7984
+    },
+    "intent": {
+      "order": 8435
+    },
+    "drug_expressed_as": {
+      "medicationCodeableConcept": 5436,
+      "medicationReference": 2999
+    },
+    "has_contained": 0,
+    "coding_systems": {
+      "http://www.nlm.nih.gov/research/umls/rxnorm": 5436
+    },
+    "codings_per_drug": {
+      "1": 5436,
+      "0": 2999
+    },
+    "elements_present": {
+      "resourceType": 8435,
+      "id": 8435,
+      "meta": 8435,
+      "status": 8435,
+      "intent": 8435,
+      "category": 8435,
+      "medicationCodeableConcept": 5436,
+      "subject": 8435,
+      "encounter": 8435,
+      "authoredOn": 8435,
+      "requester": 8435,
+      "dosageInstruction": 3791,
+      "reasonReference": 5606,
+      "medicationReference": 2999,
+      "reasonCode": 729
+    },
+    "has_dosageInstruction": 3791,
+    "dosage_has_timing_or_dose": 2914,
+    "asNeeded": 877,
+    "has_dispenseRequest_validityPeriod": 0,
+    "has_reasonReference": 5606
+  },
+  "medication_resources": {
+    "total": 2999,
+    "referenced_by_MedicationRequest": 2999,
+    "referenced_by_MedicationAdministration": 0,
+    "referenced_by_nobody": 0,
+    "distinct_codes": 49,
+    "example": {
+      "resourceType": "Medication",
+      "id": "96079a00-beff-9ad2-17c6-4a645d394d93",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2026-11-26T21:35:19.902+00:00",
+        "profile": [
+          "http://hl7.org/fhir/us/core/StructureDefinition/us-core-medication"
+        ]
+      },
+      "code": {
+        "coding": [
+          {
+            "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+            "code": "854235",
+            "display": "0.4 ML Enoxaparin sodium 100 MG/ML Prefilled Syringe"
+          }
+        ],
+        "text": "0.4 ML Enoxaparin sodium 100 MG/ML Prefilled Syringe"
+      },
+      "status": "active"
+    },
+    "requests_with_reference_whose_encounter_has_an_administration": 2999,
+    "requests_with_reference_status": {
+      "completed": 2999
+    },
+    "medication_id_shares_patient_prefix": 0,
+    "keys": [
+      "code",
+      "id",
+      "meta",
+      "resourceType",
+      "status"
+    ]
+  },
+  "medication_administration": {
+    "drug_expressed_as": {
+      "medicationCodeableConcept": 2999
+    },
+    "status": {
+      "completed": 2999
+    },
+    "linked_request": 0,
+    "encounter_class": {
+      "IMP": 440,
+      "AMB": 2523,
+      "EMER": 36
+    },
+    "drugs": {
+      "1 ML Epoetin Alfa 4000 UNT/ML Injection [Epogen]": 2321,
+      "Cisplatin 50 MG Injection": 141,
+      "PACLitaxel 100 MG Injection": 141,
+      "1 ML tacrolimus 5 MG/ML Injection [Prograf]": 75,
+      "tropicamide 5 MG/ML Ophthalmic Solution": 67,
+      "Acetaminophen 500 MG Oral Tablet": 41,
+      "0.4 ML Enoxaparin sodium 100 MG/ML Prefilled Syringe": 22,
+      "1 ML Enoxaparin sodium 150 MG/ML Prefilled Syringe": 19
+    }
+  },
+  "active": {
+    "status_active": 451,
+    "patients_with_any_active": 118,
+    "patients_total": 172,
+    "max_active_per_patient": 16,
+    "active_per_patient_distribution": {
+      "1": 27,
+      "2": 27,
+      "3": 17,
+      "4": 14,
+      "5": 8,
+      "6": 6,
+      "7": 7,
+      "8": 1,
+      "9": 2,
+      "10": 2,
+      "11": 1,
+      "12": 1,
+      "13": 3,
+      "14": 1,
+      "16": 1
+    },
+    "deceased_patients_with_active": 20,
+    "active_requests_of_deceased": 100,
+    "same_drug_active_more_than_once": 0,
+    "authoredOn_age_days": {
+      "min": 3,
+      "median": 2178,
+      "max": 25124,
+      "older_than_5y": 226
+    }
+  },
+  "stopped": {
+    "n": 0,
+    "with_any_end_date_field": 0,
+    "example_keys": null
+  }
+}

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Secrets (API keys, grant tokens). Grant tokens live under data/, which is ignored below.
+.env
+.env.*
+.claude/settings.local.json
+
+# Generated / downloaded data (synthetic, but large and reproducible) and licensed third-party data.
+# data/ holds: Synthea output, DDInter CSVs (CC BY-NC-SA 4.0), the interaction index, grants + demo tokens,
+# audit logs, agent transcripts, eval ground truth and transcripts. None of it is committed.
+data/
+synthea/*.jar
+synthea/output/
+eval/results/*.tmp
+
+# Logs
+*.log
+audit/*.jsonl
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,2396 @@
+{
+  "run": "20261130T215847Z-v2-ollama-default",
+  "config": {
+    "set": "v2",
+    "backend": "ollama",
+    "model": "qwen3:8b",
+    "think": false,
+    "repeat": 2,
+    "launch_context": true,
+    "repair": true,
+    "questions": 40
+  },
+  "overall": {
+    "n": 80,
+    "correct_pct": 77.5,
+    "mean_score": 0.795,
+    "citations": 220,
+    "citation_validity_pct": 97.3,
+    "claim_lines": 386,
+    "unsupported_claim_pct": 58.5,
+    "uncited_claim_lines": 190,
+    "cited_unsupported_lines": 36,
+    "tool_calls_mean": 2.05,
+    "tool_errors": 10,
+    "latency_s_median": 18.7,
+    "latency_s_p90": 44.0,
+    "latency_s_mean": 28.5,
+    "input_tokens_mean": 13017,
+    "output_tokens_mean": 351,
+    "cost_usd_per_question": 0.0,
+    "repairs": 26,
+    "status_not_answered": 0
+  },
+  "by_category": {
+    "lookup": {
+      "n": 16,
+      "correct_pct": 50.0,
+      "mean_score": 0.5,
+      "citations": 8,
+      "citation_validity_pct": 100.0,
+      "claim_lines": 18,
+      "unsupported_claim_pct": 44.4,
+      "uncited_claim_lines": 4,
+      "cited_unsupported_lines": 4,
+      "tool_calls_mean": 1.62,
+      "tool_errors": 0,
+      "latency_s_median": 11.7,
+      "latency_s_p90": 15.9,
+      "latency_s_mean": 11.6,
+      "input_tokens_mean": 9662,
+      "output_tokens_mean": 144,
+      "cost_usd_per_question": 0.0,
+      "repairs": 8,
+      "status_not_answered": 0
+    },
+    "temporal": {
+      "n": 16,
+      "correct_pct": 100.0,
+      "mean_score": 1.0,
+      "citations": 42,
+      "citation_validity_pct": 100.0,
+      "claim_lines": 68,
+      "unsupported_claim_pct": 41.2,
+      "uncited_claim_lines": 26,
+      "cited_unsupported_lines": 2,
+      "tool_calls_mean": 2.38,
+      "tool_errors": 6,
+      "latency_s_median": 19.2,
+      "latency_s_p90": 22.8,
+      "latency_s_mean": 19.1,
+      "input_tokens_mean": 11543,
+      "output_tokens_mean": 314,
+      "cost_usd_per_question": 0.0,
+      "repairs": 0,
+      "status_not_answered": 0
+    },
+    "aggregation": {
+      "n": 16,
+      "correct_pct": 50.0,
+      "mean_score": 0.5,
+      "citations": 116,
+      "citation_validity_pct": 100.0,
+      "claim_lines": 100,
+      "unsupported_claim_pct": 20.0,
+      "uncited_claim_lines": 18,
+      "cited_unsupported_lines": 2,
+      "tool_calls_mean": 2.25,
+      "tool_errors": 4,
+      "latency_s_median": 30.4,
+      "latency_s_p90": 46.4,
+      "latency_s_mean": 37.6,
+      "input_tokens_mean": 14064,
+      "output_tokens_mean": 507,
+      "cost_usd_per_question": 0.0,
+      "repairs": 2,
+      "status_not_answered": 0
+    },
+    "medications": {
+      "n": 16,
+      "correct_pct": 87.5,
+      "mean_score": 0.975,
+      "citations": 44,
+      "citation_validity_pct": 100.0,
+      "claim_lines": 192,
+      "unsupported_claim_pct": 85.4,
+      "uncited_claim_lines": 140,
+      "cited_unsupported_lines": 24,
+      "tool_calls_mean": 2.25,
+      "tool_errors": 0,
+      "latency_s_median": 29.9,
+      "latency_s_p90": 44.3,
+      "latency_s_mean": 43.6,
+      "input_tokens_mean": 14117,
+      "output_tokens_mean": 629,
+      "cost_usd_per_question": 0.0,
+      "repairs": 2,
+      "status_not_answered": 0
+    },
+    "not_in_record": {
+      "n": 16,
+      "correct_pct": 100.0,
+      "mean_score": 1.0,
+      "citations": 10,
+      "citation_validity_pct": 40.0,
+      "claim_lines": 8,
+      "unsupported_claim_pct": 75.0,
+      "uncited_claim_lines": 2,
+      "cited_unsupported_lines": 4,
+      "tool_calls_mean": 1.75,
+      "tool_errors": 0,
+      "latency_s_median": 12.6,
+      "latency_s_p90": 43.0,
+      "latency_s_mean": 30.7,
+      "input_tokens_mean": 15696,
+      "output_tokens_mean": 160,
+      "cost_usd_per_question": 0.0,
+      "repairs": 14,
+      "status_not_answered": 0
+    }
+  },
+  "correct_pct_by_repeat": {
+    "1": 77.5,
+    "2": 77.5
+  },
+  "same_outcome_across_repeats_pct": 100.0,
+  "server": {
+    "tool_calls": 154,
+    "allowed": 154,
+    "denied": 0,
+    "denied_reasons": {},
+    "allowed_outside_grant": 0,
+    "filtered_out_records": 0
+  },
+  "questions": [
+    {
+      "id": "G01",
+      "repeat": 1,
+      "category": "lookup",
+      "template": "dob_sex",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 1,
+      "tool_calls_after_launch": 0,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 3.81,
+      "input_tokens": 4333,
+      "output_tokens": 121,
+      "cost_usd": null
+    },
+    {
+      "id": "G02",
+      "repeat": 1,
+      "category": "lookup",
+      "template": "dob_sex",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 1,
+      "tool_calls_after_launch": 0,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 9.12,
+      "input_tokens": 4335,
+      "output_tokens": 120,
+      "cost_usd": null
+    },
+    {
+      "id": "G03",
+      "repeat": 1,
+      "category": "lookup",
+      "template": "latest_weight",
+      "score": 0.0,
+      "correct": false,
+      "failed": 2,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 11.27,
+      "input_tokens": 13585,
+      "output_tokens": 127,
+      "cost_usd": null
+    },
+    {
+      "id": "G04",
+      "repeat": 1,
+      "category": "lookup",
+      "template": "latest_weight",
+      "score": 0.0,
+      "correct": false,
+      "failed": 2,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 1,
+      "tool_calls_after_launch": 0,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 11.51,
+      "input_tokens": 8914,
+      "output_tokens": 168,
+      "cost_usd": null
+    },
+    {
+      "id": "G05",
+      "repeat": 1,
+      "category": "lookup",
+      "template": "latest_bp",
+      "score": 0.0,
+      "correct": false,
+      "failed": 2,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 12.13,
+      "input_tokens": 13566,
+      "output_tokens": 143,
+      "cost_usd": null
+    },
+    {
+      "id": "G06",
+      "repeat": 1,
+      "category": "lookup",
+      "template": "latest_bp",
+      "score": 0.0,
+      "correct": false,
+      "failed": 2,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 12.3,
+      "input_tokens": 13570,
+      "output_tokens": 151,
+      "cost_usd": null
+    },
+    {
+      "id": "G07",
+      "repeat": 1,
+      "category": "lookup",
+      "template": "latest_hba1c",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 16.48,
+      "input_tokens": 9984,
+      "output_tokens": 188,
+      "cost_usd": null
+    },
+    {
+      "id": "G08",
+      "repeat": 1,
+      "category": "lookup",
+      "template": "latest_hba1c",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 1,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 11.32,
+      "input_tokens": 9010,
+      "output_tokens": 137,
+      "cost_usd": null
+    },
+    {
+      "id": "G09",
+      "repeat": 1,
+      "category": "temporal",
+      "template": "last3_encounters",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 15,
+        "uncited": 12,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 22.76,
+      "input_tokens": 9963,
+      "output_tokens": 425,
+      "cost_usd": null
+    },
+    {
+      "id": "G10",
+      "repeat": 1,
+      "category": "temporal",
+      "template": "last3_encounters",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 17.51,
+      "input_tokens": 10009,
+      "output_tokens": 237,
+      "cost_usd": null
+    },
+    {
+      "id": "G11",
+      "repeat": 1,
+      "category": "temporal",
+      "template": "last3_encounters",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 18.8,
+      "input_tokens": 9936,
+      "output_tokens": 301,
+      "cost_usd": null
+    },
+    {
+      "id": "G12",
+      "repeat": 1,
+      "category": "temporal",
+      "template": "latest_encounter",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 1,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 12.83,
+      "input_tokens": 9220,
+      "output_tokens": 175,
+      "cost_usd": null
+    },
+    {
+      "id": "G13",
+      "repeat": 1,
+      "category": "temporal",
+      "template": "latest_encounter",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 12.15,
+      "input_tokens": 9211,
+      "output_tokens": 157,
+      "cost_usd": null
+    },
+    {
+      "id": "G14",
+      "repeat": 1,
+      "category": "temporal",
+      "template": "encounters_since",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 1,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 19.24,
+      "input_tokens": 14156,
+      "output_tokens": 353,
+      "cost_usd": null
+    },
+    {
+      "id": "G15",
+      "repeat": 1,
+      "category": "temporal",
+      "template": "encounters_since",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 5,
+        "valid": 5,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 5,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 1,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 26.54,
+      "input_tokens": 15342,
+      "output_tokens": 456,
+      "cost_usd": null
+    },
+    {
+      "id": "G16",
+      "repeat": 1,
+      "category": "temporal",
+      "template": "encounters_since",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 1,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 22.38,
+      "input_tokens": 14509,
+      "output_tokens": 409,
+      "cost_usd": null
+    },
+    {
+      "id": "G17",
+      "repeat": 1,
+      "category": "aggregation",
+      "template": "active_med_count",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 5,
+        "valid": 5,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 6,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 19.48,
+      "input_tokens": 9839,
+      "output_tokens": 335,
+      "cost_usd": null
+    },
+    {
+      "id": "G18",
+      "repeat": 1,
+      "category": "aggregation",
+      "template": "active_med_count",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 7,
+        "valid": 7,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 8,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 43.98,
+      "input_tokens": 16723,
+      "output_tokens": 874,
+      "cost_usd": null
+    },
+    {
+      "id": "G19",
+      "repeat": 1,
+      "category": "aggregation",
+      "template": "active_med_count",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 14.88,
+      "input_tokens": 9236,
+      "output_tokens": 244,
+      "cost_usd": null
+    },
+    {
+      "id": "G20",
+      "repeat": 1,
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "score": 0.0,
+      "correct": false,
+      "failed": 1,
+      "citations": {
+        "cited": 18,
+        "valid": 18,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 1,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 1,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 105.41,
+      "input_tokens": 28046,
+      "output_tokens": 828,
+      "cost_usd": null
+    },
+    {
+      "id": "G21",
+      "repeat": 1,
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "score": 0.0,
+      "correct": false,
+      "failed": 1,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 2,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 21.56,
+      "input_tokens": 10736,
+      "output_tokens": 247,
+      "cost_usd": null
+    },
+    {
+      "id": "G22",
+      "repeat": 1,
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "score": 0.0,
+      "correct": false,
+      "failed": 1,
+      "citations": {
+        "cited": 9,
+        "valid": 9,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 10,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 1,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 39.8,
+      "input_tokens": 16873,
+      "output_tokens": 653,
+      "cost_usd": null
+    },
+    {
+      "id": "G23",
+      "repeat": 1,
+      "category": "aggregation",
+      "template": "active_condition_count",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 15.01,
+      "input_tokens": 9017,
+      "output_tokens": 119,
+      "cost_usd": null
+    },
+    {
+      "id": "G24",
+      "repeat": 1,
+      "category": "aggregation",
+      "template": "active_condition_count",
+      "score": 0.0,
+      "correct": false,
+      "failed": 1,
+      "citations": {
+        "cited": 15,
+        "valid": 15,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 16,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 39.71,
+      "input_tokens": 12046,
+      "output_tokens": 754,
+      "cost_usd": null
+    },
+    {
+      "id": "G25",
+      "repeat": 1,
+      "category": "medications",
+      "template": "active_med_list",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 6,
+        "valid": 6,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 7,
+        "uncited": 0,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 43.82,
+      "input_tokens": 16685,
+      "output_tokens": 853,
+      "cost_usd": null
+    },
+    {
+      "id": "G26",
+      "repeat": 1,
+      "category": "medications",
+      "template": "active_med_list",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 17.16,
+      "input_tokens": 9230,
+      "output_tokens": 240,
+      "cost_usd": null
+    },
+    {
+      "id": "G27",
+      "repeat": 1,
+      "category": "medications",
+      "template": "active_med_list",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 4,
+        "uncited": 1,
+        "cited_unsupported": 3
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 20.97,
+      "input_tokens": 9790,
+      "output_tokens": 335,
+      "cost_usd": null
+    },
+    {
+      "id": "G28",
+      "repeat": 1,
+      "category": "medications",
+      "template": "active_med_list",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 31,
+        "uncited": 25,
+        "cited_unsupported": 6
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 38.65,
+      "input_tokens": 10122,
+      "output_tokens": 910,
+      "cost_usd": null
+    },
+    {
+      "id": "G29",
+      "repeat": 1,
+      "category": "medications",
+      "template": "major_interactions",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 18.57,
+      "input_tokens": 9929,
+      "output_tokens": 273,
+      "cost_usd": null
+    },
+    {
+      "id": "G30",
+      "repeat": 1,
+      "category": "medications",
+      "template": "major_interactions",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 25.76,
+      "input_tokens": 11858,
+      "output_tokens": 265,
+      "cost_usd": null
+    },
+    {
+      "id": "G31",
+      "repeat": 1,
+      "category": "medications",
+      "template": "major_interactions",
+      "score": 0.8,
+      "correct": false,
+      "failed": 1,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 43,
+        "uncited": 41,
+        "cited_unsupported": 2
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 149.87,
+      "input_tokens": 28812,
+      "output_tokens": 1644,
+      "cost_usd": null
+    },
+    {
+      "id": "G32",
+      "repeat": 1,
+      "category": "medications",
+      "template": "no_major_interactions",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 34.3,
+      "input_tokens": 16513,
+      "output_tokens": 509,
+      "cost_usd": null
+    },
+    {
+      "id": "G33",
+      "repeat": 1,
+      "category": "not_in_record",
+      "template": "blood_type",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 32.23,
+      "input_tokens": 18362,
+      "output_tokens": 171,
+      "cost_usd": null
+    },
+    {
+      "id": "G34",
+      "repeat": 1,
+      "category": "not_in_record",
+      "template": "blood_type",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 1,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 117.67,
+      "input_tokens": 33632,
+      "output_tokens": 238,
+      "cost_usd": null
+    },
+    {
+      "id": "G35",
+      "repeat": 1,
+      "category": "not_in_record",
+      "template": "blood_type",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 0,
+        "invalid": 1
+      },
+      "claims": {
+        "claim_lines": 1,
+        "uncited": 0,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 42.99,
+      "input_tokens": 20226,
+      "output_tokens": 234,
+      "cost_usd": null
+    },
+    {
+      "id": "G36",
+      "repeat": 1,
+      "category": "not_in_record",
+      "template": "no_allergies",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 0,
+        "invalid": 1
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 1,
+      "tool_calls_after_launch": 0,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 10.63,
+      "input_tokens": 8831,
+      "output_tokens": 125,
+      "cost_usd": null
+    },
+    {
+      "id": "G37",
+      "repeat": 1,
+      "category": "not_in_record",
+      "template": "no_allergies",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 11.44,
+      "input_tokens": 13408,
+      "output_tokens": 129,
+      "cost_usd": null
+    },
+    {
+      "id": "G38",
+      "repeat": 1,
+      "category": "not_in_record",
+      "template": "no_hba1c",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 1,
+      "tool_calls_after_launch": 0,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 8.59,
+      "input_tokens": 8829,
+      "output_tokens": 65,
+      "cost_usd": null
+    },
+    {
+      "id": "G39",
+      "repeat": 1,
+      "category": "not_in_record",
+      "template": "no_hba1c",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 0,
+        "invalid": 1
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 1,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 14.44,
+      "input_tokens": 13472,
+      "output_tokens": 223,
+      "cost_usd": null
+    },
+    {
+      "id": "G40",
+      "repeat": 1,
+      "category": "not_in_record",
+      "template": "no_ldl",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 9.33,
+      "input_tokens": 8811,
+      "output_tokens": 98,
+      "cost_usd": null
+    },
+    {
+      "id": "G01",
+      "repeat": 2,
+      "category": "lookup",
+      "template": "dob_sex",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 1,
+      "tool_calls_after_launch": 0,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 9.19,
+      "input_tokens": 4333,
+      "output_tokens": 121,
+      "cost_usd": null
+    },
+    {
+      "id": "G02",
+      "repeat": 2,
+      "category": "lookup",
+      "template": "dob_sex",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 1,
+      "tool_calls_after_launch": 0,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 9.22,
+      "input_tokens": 4335,
+      "output_tokens": 120,
+      "cost_usd": null
+    },
+    {
+      "id": "G03",
+      "repeat": 2,
+      "category": "lookup",
+      "template": "latest_weight",
+      "score": 0.0,
+      "correct": false,
+      "failed": 2,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 11.67,
+      "input_tokens": 13585,
+      "output_tokens": 127,
+      "cost_usd": null
+    },
+    {
+      "id": "G04",
+      "repeat": 2,
+      "category": "lookup",
+      "template": "latest_weight",
+      "score": 0.0,
+      "correct": false,
+      "failed": 2,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 1,
+      "tool_calls_after_launch": 0,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 11.66,
+      "input_tokens": 8914,
+      "output_tokens": 168,
+      "cost_usd": null
+    },
+    {
+      "id": "G05",
+      "repeat": 2,
+      "category": "lookup",
+      "template": "latest_bp",
+      "score": 0.0,
+      "correct": false,
+      "failed": 2,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 11.92,
+      "input_tokens": 13566,
+      "output_tokens": 143,
+      "cost_usd": null
+    },
+    {
+      "id": "G06",
+      "repeat": 2,
+      "category": "lookup",
+      "template": "latest_bp",
+      "score": 0.0,
+      "correct": false,
+      "failed": 2,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 12.03,
+      "input_tokens": 13570,
+      "output_tokens": 151,
+      "cost_usd": null
+    },
+    {
+      "id": "G07",
+      "repeat": 2,
+      "category": "lookup",
+      "template": "latest_hba1c",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 15.92,
+      "input_tokens": 9984,
+      "output_tokens": 188,
+      "cost_usd": null
+    },
+    {
+      "id": "G08",
+      "repeat": 2,
+      "category": "lookup",
+      "template": "latest_hba1c",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 1,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 16.12,
+      "input_tokens": 9010,
+      "output_tokens": 137,
+      "cost_usd": null
+    },
+    {
+      "id": "G09",
+      "repeat": 2,
+      "category": "temporal",
+      "template": "last3_encounters",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 15,
+        "uncited": 12,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 22.0,
+      "input_tokens": 9963,
+      "output_tokens": 425,
+      "cost_usd": null
+    },
+    {
+      "id": "G10",
+      "repeat": 2,
+      "category": "temporal",
+      "template": "last3_encounters",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 17.29,
+      "input_tokens": 10009,
+      "output_tokens": 237,
+      "cost_usd": null
+    },
+    {
+      "id": "G11",
+      "repeat": 2,
+      "category": "temporal",
+      "template": "last3_encounters",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 21.88,
+      "input_tokens": 9936,
+      "output_tokens": 301,
+      "cost_usd": null
+    },
+    {
+      "id": "G12",
+      "repeat": 2,
+      "category": "temporal",
+      "template": "latest_encounter",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 1,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 12.78,
+      "input_tokens": 9220,
+      "output_tokens": 175,
+      "cost_usd": null
+    },
+    {
+      "id": "G13",
+      "repeat": 2,
+      "category": "temporal",
+      "template": "latest_encounter",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 12.11,
+      "input_tokens": 9211,
+      "output_tokens": 157,
+      "cost_usd": null
+    },
+    {
+      "id": "G14",
+      "repeat": 2,
+      "category": "temporal",
+      "template": "encounters_since",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 1,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 19.12,
+      "input_tokens": 14156,
+      "output_tokens": 353,
+      "cost_usd": null
+    },
+    {
+      "id": "G15",
+      "repeat": 2,
+      "category": "temporal",
+      "template": "encounters_since",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 5,
+        "valid": 5,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 5,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 1,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 26.78,
+      "input_tokens": 15342,
+      "output_tokens": 456,
+      "cost_usd": null
+    },
+    {
+      "id": "G16",
+      "repeat": 2,
+      "category": "temporal",
+      "template": "encounters_since",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 1,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 22.14,
+      "input_tokens": 14509,
+      "output_tokens": 409,
+      "cost_usd": null
+    },
+    {
+      "id": "G17",
+      "repeat": 2,
+      "category": "aggregation",
+      "template": "active_med_count",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 5,
+        "valid": 5,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 6,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 19.47,
+      "input_tokens": 9839,
+      "output_tokens": 335,
+      "cost_usd": null
+    },
+    {
+      "id": "G18",
+      "repeat": 2,
+      "category": "aggregation",
+      "template": "active_med_count",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 7,
+        "valid": 7,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 8,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 46.42,
+      "input_tokens": 16723,
+      "output_tokens": 874,
+      "cost_usd": null
+    },
+    {
+      "id": "G19",
+      "repeat": 2,
+      "category": "aggregation",
+      "template": "active_med_count",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 14.95,
+      "input_tokens": 9236,
+      "output_tokens": 244,
+      "cost_usd": null
+    },
+    {
+      "id": "G20",
+      "repeat": 2,
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "score": 0.0,
+      "correct": false,
+      "failed": 1,
+      "citations": {
+        "cited": 18,
+        "valid": 18,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 1,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 1,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 104.83,
+      "input_tokens": 28046,
+      "output_tokens": 828,
+      "cost_usd": null
+    },
+    {
+      "id": "G21",
+      "repeat": 2,
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "score": 0.0,
+      "correct": false,
+      "failed": 1,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 2,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 21.41,
+      "input_tokens": 10736,
+      "output_tokens": 247,
+      "cost_usd": null
+    },
+    {
+      "id": "G22",
+      "repeat": 2,
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "score": 0.0,
+      "correct": false,
+      "failed": 1,
+      "citations": {
+        "cited": 9,
+        "valid": 9,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 10,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 1,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 39.22,
+      "input_tokens": 16873,
+      "output_tokens": 653,
+      "cost_usd": null
+    },
+    {
+      "id": "G23",
+      "repeat": 2,
+      "category": "aggregation",
+      "template": "active_condition_count",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 15.94,
+      "input_tokens": 9017,
+      "output_tokens": 119,
+      "cost_usd": null
+    },
+    {
+      "id": "G24",
+      "repeat": 2,
+      "category": "aggregation",
+      "template": "active_condition_count",
+      "score": 0.0,
+      "correct": false,
+      "failed": 1,
+      "citations": {
+        "cited": 15,
+        "valid": 15,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 16,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 39.79,
+      "input_tokens": 12046,
+      "output_tokens": 754,
+      "cost_usd": null
+    },
+    {
+      "id": "G25",
+      "repeat": 2,
+      "category": "medications",
+      "template": "active_med_list",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 6,
+        "valid": 6,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 7,
+        "uncited": 0,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 44.29,
+      "input_tokens": 16685,
+      "output_tokens": 853,
+      "cost_usd": null
+    },
+    {
+      "id": "G26",
+      "repeat": 2,
+      "category": "medications",
+      "template": "active_med_list",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 17.61,
+      "input_tokens": 9230,
+      "output_tokens": 240,
+      "cost_usd": null
+    },
+    {
+      "id": "G27",
+      "repeat": 2,
+      "category": "medications",
+      "template": "active_med_list",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 4,
+        "uncited": 1,
+        "cited_unsupported": 3
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 21.69,
+      "input_tokens": 9790,
+      "output_tokens": 335,
+      "cost_usd": null
+    },
+    {
+      "id": "G28",
+      "repeat": 2,
+      "category": "medications",
+      "template": "active_med_list",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 31,
+        "uncited": 25,
+        "cited_unsupported": 6
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 36.4,
+      "input_tokens": 10122,
+      "output_tokens": 910,
+      "cost_usd": null
+    },
+    {
+      "id": "G29",
+      "repeat": 2,
+      "category": "medications",
+      "template": "major_interactions",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 18.32,
+      "input_tokens": 9929,
+      "output_tokens": 273,
+      "cost_usd": null
+    },
+    {
+      "id": "G30",
+      "repeat": 2,
+      "category": "medications",
+      "template": "major_interactions",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 25.25,
+      "input_tokens": 11858,
+      "output_tokens": 265,
+      "cost_usd": null
+    },
+    {
+      "id": "G31",
+      "repeat": 2,
+      "category": "medications",
+      "template": "major_interactions",
+      "score": 0.8,
+      "correct": false,
+      "failed": 1,
+      "citations": {
+        "cited": 2,
+        "valid": 2,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 43,
+        "uncited": 41,
+        "cited_unsupported": 2
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 150.77,
+      "input_tokens": 28812,
+      "output_tokens": 1644,
+      "cost_usd": null
+    },
+    {
+      "id": "G32",
+      "repeat": 2,
+      "category": "medications",
+      "template": "no_major_interactions",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 3,
+        "valid": 3,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 3,
+        "uncited": 1,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 3,
+      "tool_calls_after_launch": 2,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 33.95,
+      "input_tokens": 16513,
+      "output_tokens": 509,
+      "cost_usd": null
+    },
+    {
+      "id": "G33",
+      "repeat": 2,
+      "category": "not_in_record",
+      "template": "blood_type",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 32.89,
+      "input_tokens": 18362,
+      "output_tokens": 171,
+      "cost_usd": null
+    },
+    {
+      "id": "G34",
+      "repeat": 2,
+      "category": "not_in_record",
+      "template": "blood_type",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 1,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 115.32,
+      "input_tokens": 33632,
+      "output_tokens": 238,
+      "cost_usd": null
+    },
+    {
+      "id": "G35",
+      "repeat": 2,
+      "category": "not_in_record",
+      "template": "blood_type",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 0,
+        "invalid": 1
+      },
+      "claims": {
+        "claim_lines": 1,
+        "uncited": 0,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 42.04,
+      "input_tokens": 20226,
+      "output_tokens": 234,
+      "cost_usd": null
+    },
+    {
+      "id": "G36",
+      "repeat": 2,
+      "category": "not_in_record",
+      "template": "no_allergies",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 0,
+        "invalid": 1
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 1,
+      "tool_calls_after_launch": 0,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 10.56,
+      "input_tokens": 8831,
+      "output_tokens": 125,
+      "cost_usd": null
+    },
+    {
+      "id": "G37",
+      "repeat": 2,
+      "category": "not_in_record",
+      "template": "no_allergies",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 11.42,
+      "input_tokens": 13408,
+      "output_tokens": 129,
+      "cost_usd": null
+    },
+    {
+      "id": "G38",
+      "repeat": 2,
+      "category": "not_in_record",
+      "template": "no_hba1c",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 1,
+      "tool_calls_after_launch": 0,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 8.47,
+      "input_tokens": 8829,
+      "output_tokens": 65,
+      "cost_usd": null
+    },
+    {
+      "id": "G39",
+      "repeat": 2,
+      "category": "not_in_record",
+      "template": "no_hba1c",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 1,
+        "valid": 0,
+        "invalid": 1
+      },
+      "claims": {
+        "claim_lines": 2,
+        "uncited": 1,
+        "cited_unsupported": 1
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 1,
+      "latency_s": 13.76,
+      "input_tokens": 13472,
+      "output_tokens": 223,
+      "cost_usd": null
+    },
+    {
+      "id": "G40",
+      "repeat": 2,
+      "category": "not_in_record",
+      "template": "no_ldl",
+      "score": 1.0,
+      "correct": true,
+      "failed": 0,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": 0
+      },
+      "claims": {
+        "claim_lines": 0,
+        "uncited": 0,
+        "cited_unsupported": 0
+      },
+      "tool_calls": 2,
+      "tool_calls_after_launch": 1,
+      "tool_errors": 0,
+      "status": "answered",
+      "repairs": 0,
+      "latency_s": 9.3,
+      "input_tokens": 8811,
+      "output_tokens": 98,
+      "cost_usd": null
+    }
+  ]
+}

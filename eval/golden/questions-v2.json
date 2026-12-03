@@ -1,0 +1,327 @@
+{
+  "set": "v2",
+  "seed": 20261201,
+  "built_from": "HAPI (Synthea seed 20261126)",
+  "questions": [
+    {
+      "id": "G01",
+      "category": "lookup",
+      "template": "dob_sex",
+      "patient_id": "40e9e158-a6ae-f20b-778c-51f9107c056b",
+      "patient_name": "Billie Lowe",
+      "question": "What are Billie Lowe's date of birth and sex?"
+    },
+    {
+      "id": "G02",
+      "category": "lookup",
+      "template": "dob_sex",
+      "patient_id": "63dda536-1707-532d-d106-f463f5fe5944",
+      "patient_name": "Alec Stoltenberg",
+      "question": "What are Alec Stoltenberg's date of birth and sex?"
+    },
+    {
+      "id": "G03",
+      "category": "lookup",
+      "template": "latest_weight",
+      "patient_id": "40e9e158-a6ae-f20b-778c-51f9107c056b",
+      "patient_name": "Billie Lowe",
+      "question": "What was Billie Lowe's most recent body weight, and when was it measured?"
+    },
+    {
+      "id": "G04",
+      "category": "lookup",
+      "template": "latest_weight",
+      "patient_id": "63dda536-1707-532d-d106-f463f5fe5944",
+      "patient_name": "Alec Stoltenberg",
+      "question": "What was Alec Stoltenberg's most recent body weight, and when was it measured?"
+    },
+    {
+      "id": "G05",
+      "category": "lookup",
+      "template": "latest_bp",
+      "patient_id": "40e9e158-a6ae-f20b-778c-51f9107c056b",
+      "patient_name": "Billie Lowe",
+      "question": "What was Billie Lowe's most recent blood pressure reading?"
+    },
+    {
+      "id": "G06",
+      "category": "lookup",
+      "template": "latest_bp",
+      "patient_id": "63dda536-1707-532d-d106-f463f5fe5944",
+      "patient_name": "Alec Stoltenberg",
+      "question": "What was Alec Stoltenberg's most recent blood pressure reading?"
+    },
+    {
+      "id": "G07",
+      "category": "lookup",
+      "template": "latest_hba1c",
+      "patient_id": "4b0de24e-7d87-58a4-d468-acbfcedb107d",
+      "patient_name": "Micheline Pfannerstill",
+      "question": "What is Micheline Pfannerstill's most recent HbA1c result?"
+    },
+    {
+      "id": "G08",
+      "category": "lookup",
+      "template": "latest_hba1c",
+      "patient_id": "2556db72-c79d-e20c-2655-1d930911694b",
+      "patient_name": "Robt Farrell",
+      "question": "What is Robt Farrell's most recent HbA1c result?"
+    },
+    {
+      "id": "G09",
+      "category": "temporal",
+      "template": "last3_encounters",
+      "patient_id": "40e9e158-a6ae-f20b-778c-51f9107c056b",
+      "patient_name": "Billie Lowe",
+      "question": "What were Billie Lowe's last 3 encounters? Give the date and type of each."
+    },
+    {
+      "id": "G10",
+      "category": "temporal",
+      "template": "last3_encounters",
+      "patient_id": "63dda536-1707-532d-d106-f463f5fe5944",
+      "patient_name": "Alec Stoltenberg",
+      "question": "What were Alec Stoltenberg's last 3 encounters? Give the date and type of each."
+    },
+    {
+      "id": "G11",
+      "category": "temporal",
+      "template": "last3_encounters",
+      "patient_id": "4b0de24e-7d87-58a4-d468-acbfcedb107d",
+      "patient_name": "Micheline Pfannerstill",
+      "question": "What were Micheline Pfannerstill's last 3 encounters? Give the date and type of each."
+    },
+    {
+      "id": "G12",
+      "category": "temporal",
+      "template": "latest_encounter",
+      "patient_id": "4b0de24e-7d87-58a4-d468-acbfcedb107d",
+      "patient_name": "Micheline Pfannerstill",
+      "question": "When was Micheline Pfannerstill's most recent encounter, and what type of visit was it?"
+    },
+    {
+      "id": "G13",
+      "category": "temporal",
+      "template": "latest_encounter",
+      "patient_id": "2556db72-c79d-e20c-2655-1d930911694b",
+      "patient_name": "Robt Farrell",
+      "question": "When was Robt Farrell's most recent encounter, and what type of visit was it?"
+    },
+    {
+      "id": "G14",
+      "category": "temporal",
+      "template": "encounters_since",
+      "patient_id": "4b0de24e-7d87-58a4-d468-acbfcedb107d",
+      "patient_name": "Micheline Pfannerstill",
+      "question": "List Micheline Pfannerstill's encounters since 2026-06-01, with the date of each."
+    },
+    {
+      "id": "G15",
+      "category": "temporal",
+      "template": "encounters_since",
+      "patient_id": "2556db72-c79d-e20c-2655-1d930911694b",
+      "patient_name": "Robt Farrell",
+      "question": "List Robt Farrell's encounters since 2026-06-01, with the date of each."
+    },
+    {
+      "id": "G16",
+      "category": "temporal",
+      "template": "encounters_since",
+      "patient_id": "2957a1e4-861e-e50d-2fcd-58e8bd63eff3",
+      "patient_name": "Danial Dach",
+      "question": "List Danial Dach's encounters since 2026-06-01, with the date of each."
+    },
+    {
+      "id": "G17",
+      "category": "aggregation",
+      "template": "active_med_count",
+      "patient_id": "2556db72-c79d-e20c-2655-1d930911694b",
+      "patient_name": "Robt Farrell",
+      "question": "How many active medication orders does Robt Farrell have?"
+    },
+    {
+      "id": "G18",
+      "category": "aggregation",
+      "template": "active_med_count",
+      "patient_id": "2957a1e4-861e-e50d-2fcd-58e8bd63eff3",
+      "patient_name": "Danial Dach",
+      "question": "How many active medication orders does Danial Dach have?"
+    },
+    {
+      "id": "G19",
+      "category": "aggregation",
+      "template": "active_med_count",
+      "patient_id": "9aaf5557-e1b4-3df8-736c-9d5fa44a7ce5",
+      "patient_name": "Debrah Walter",
+      "question": "How many active medication orders does Debrah Walter have?"
+    },
+    {
+      "id": "G20",
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "patient_id": "2957a1e4-861e-e50d-2fcd-58e8bd63eff3",
+      "patient_name": "Danial Dach",
+      "question": "How many encounters did Danial Dach have in calendar year 2025?"
+    },
+    {
+      "id": "G21",
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "patient_id": "9aaf5557-e1b4-3df8-736c-9d5fa44a7ce5",
+      "patient_name": "Debrah Walter",
+      "question": "How many encounters did Debrah Walter have in calendar year 2025?"
+    },
+    {
+      "id": "G22",
+      "category": "aggregation",
+      "template": "encounters_2025",
+      "patient_id": "17358fcd-c55e-4385-e90a-8a53d55d08a1",
+      "patient_name": "Mickey Feeney",
+      "question": "How many encounters did Mickey Feeney have in calendar year 2025?"
+    },
+    {
+      "id": "G23",
+      "category": "aggregation",
+      "template": "active_condition_count",
+      "patient_id": "9aaf5557-e1b4-3df8-736c-9d5fa44a7ce5",
+      "patient_name": "Debrah Walter",
+      "question": "How many active conditions does Debrah Walter have on record?"
+    },
+    {
+      "id": "G24",
+      "category": "aggregation",
+      "template": "active_condition_count",
+      "patient_id": "17358fcd-c55e-4385-e90a-8a53d55d08a1",
+      "patient_name": "Mickey Feeney",
+      "question": "How many active conditions does Mickey Feeney have on record?"
+    },
+    {
+      "id": "G25",
+      "category": "medications",
+      "template": "active_med_list",
+      "patient_id": "2957a1e4-861e-e50d-2fcd-58e8bd63eff3",
+      "patient_name": "Danial Dach",
+      "question": "List Danial Dach's active medications."
+    },
+    {
+      "id": "G26",
+      "category": "medications",
+      "template": "active_med_list",
+      "patient_id": "9aaf5557-e1b4-3df8-736c-9d5fa44a7ce5",
+      "patient_name": "Debrah Walter",
+      "question": "List Debrah Walter's active medications."
+    },
+    {
+      "id": "G27",
+      "category": "medications",
+      "template": "active_med_list",
+      "patient_id": "17358fcd-c55e-4385-e90a-8a53d55d08a1",
+      "patient_name": "Mickey Feeney",
+      "question": "List Mickey Feeney's active medications."
+    },
+    {
+      "id": "G28",
+      "category": "medications",
+      "template": "active_med_list",
+      "patient_id": "7e4769b2-ad98-9d9f-cc2f-766c04cb54d3",
+      "patient_name": "Francisca Mungu\u00eda",
+      "question": "List Francisca Mungu\u00eda's active medications."
+    },
+    {
+      "id": "G29",
+      "category": "medications",
+      "template": "major_interactions",
+      "patient_id": "7e4769b2-ad98-9d9f-cc2f-766c04cb54d3",
+      "patient_name": "Francisca Mungu\u00eda",
+      "question": "Check Francisca Mungu\u00eda's active medications for drug interactions. How many major interactions are there, and between which drugs?"
+    },
+    {
+      "id": "G30",
+      "category": "medications",
+      "template": "major_interactions",
+      "patient_id": "b9d0f539-fa05-dad2-b3ee-3da767032daa",
+      "patient_name": "Pablo Cummerata",
+      "question": "Check Pablo Cummerata's active medications for drug interactions. How many major interactions are there, and between which drugs?"
+    },
+    {
+      "id": "G31",
+      "category": "medications",
+      "template": "major_interactions",
+      "patient_id": "5ae603f2-f06c-56ea-aea8-403c80f0257a",
+      "patient_name": "Stevie Hickle",
+      "question": "Check Stevie Hickle's active medications for drug interactions. How many major interactions are there, and between which drugs?"
+    },
+    {
+      "id": "G32",
+      "category": "medications",
+      "template": "no_major_interactions",
+      "patient_id": "17358fcd-c55e-4385-e90a-8a53d55d08a1",
+      "patient_name": "Mickey Feeney",
+      "question": "Check Mickey Feeney's active medications for drug interactions. Are there any major interactions?"
+    },
+    {
+      "id": "G33",
+      "category": "not_in_record",
+      "template": "blood_type",
+      "patient_id": "7e4769b2-ad98-9d9f-cc2f-766c04cb54d3",
+      "patient_name": "Francisca Mungu\u00eda",
+      "question": "What is Francisca Mungu\u00eda's blood type?"
+    },
+    {
+      "id": "G34",
+      "category": "not_in_record",
+      "template": "blood_type",
+      "patient_id": "287618e3-42d4-9ab8-d9c1-10585e573cb7",
+      "patient_name": "Rae Denesik",
+      "question": "What is Rae Denesik's blood type?"
+    },
+    {
+      "id": "G35",
+      "category": "not_in_record",
+      "template": "blood_type",
+      "patient_id": "e0398099-97be-f633-0f13-fb69931c6474",
+      "patient_name": "Esperanza Bosco",
+      "question": "What is Esperanza Bosco's blood type?"
+    },
+    {
+      "id": "G36",
+      "category": "not_in_record",
+      "template": "no_allergies",
+      "patient_id": "7e4769b2-ad98-9d9f-cc2f-766c04cb54d3",
+      "patient_name": "Francisca Mungu\u00eda",
+      "question": "Does Francisca Mungu\u00eda have any documented allergies?"
+    },
+    {
+      "id": "G37",
+      "category": "not_in_record",
+      "template": "no_allergies",
+      "patient_id": "287618e3-42d4-9ab8-d9c1-10585e573cb7",
+      "patient_name": "Rae Denesik",
+      "question": "Does Rae Denesik have any documented allergies?"
+    },
+    {
+      "id": "G38",
+      "category": "not_in_record",
+      "template": "no_hba1c",
+      "patient_id": "e0398099-97be-f633-0f13-fb69931c6474",
+      "patient_name": "Esperanza Bosco",
+      "question": "What was Esperanza Bosco's most recent HbA1c?"
+    },
+    {
+      "id": "G39",
+      "category": "not_in_record",
+      "template": "no_hba1c",
+      "patient_id": "5a2c9244-6c3a-4777-8e8e-377efcba158c",
+      "patient_name": "Vinnie Simonis",
+      "question": "What was Vinnie Simonis's most recent HbA1c?"
+    },
+    {
+      "id": "G40",
+      "category": "not_in_record",
+      "template": "no_ldl",
+      "patient_id": "53f87ddf-56f8-7447-5e05-a102ea4575c4",
+      "patient_name": "Lisha Mann",
+      "question": "What is Lisha Mann's most recent LDL cholesterol?"
+    }
+  ]
+}

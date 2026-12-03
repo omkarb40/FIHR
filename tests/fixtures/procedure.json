@@ -1,0 +1,36 @@
+{
+ "resourceType": "Procedure",
+ "id": "04104666-9a08-ecd1-041b-6dcda0488604",
+ "meta": {
+  "versionId": "1",
+  "lastUpdated": "2026-11-26T21:36:37.561+00:00",
+  "profile": [
+   "http://hl7.org/fhir/us/core/StructureDefinition/us-core-procedure"
+  ]
+ },
+ "status": "completed",
+ "code": {
+  "coding": [
+   {
+    "system": "http://snomed.info/sct",
+    "code": "710841007",
+    "display": "Assessment of anxiety (procedure)"
+   }
+  ],
+  "text": "Assessment of anxiety (procedure)"
+ },
+ "subject": {
+  "reference": "Patient/04104666-9a08-ecd1-8197-3016d0947b61"
+ },
+ "encounter": {
+  "reference": "Encounter/04104666-9a08-ecd1-46bf-ab2c29916e4a"
+ },
+ "performedPeriod": {
+  "start": "1994-02-13T12:45:59-05:00",
+  "end": "1994-02-13T13:01:55-05:00"
+ },
+ "location": {
+  "reference": "Location/4c30dd4b-68eb-3bab-88df-7d4515b6a715",
+  "display": "DANVERS FAMILY DOCTORS PC"
+ }
+}

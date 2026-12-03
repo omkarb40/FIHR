@@ -1,0 +1,52 @@
+[project]
+name = "fhir-agent"
+version = "0.1.0"
+description = "FHIR clinical-data agent with a scoped-access, read-only MCP server (synthetic data only)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=1,<2",
+    "httpx>=0.27",
+    "mcp>=2.3,<3",
+    "pydantic>=2.8",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.6",
+    "mypy>=1.11",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fhir_agent"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.uv]
+# Use a uv-managed CPython (not anaconda/pyenv) so the env is the same on any machine.
+python-preference = "only-managed"
+
+[tool.ruff.lint.per-file-ignores]
+# Exploration scripts favour readable one-liners over wrapping; they are evidence, not library code.
+"explore/*" = ["E501", "E731", "I001"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: needs the live HAPI server (make up && make load)"]
+addopts = "-ra"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+packages = ["fhir_agent"]
+mypy_path = "src"

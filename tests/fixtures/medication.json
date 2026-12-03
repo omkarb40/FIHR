@@ -1,0 +1,22 @@
+{
+ "resourceType": "Medication",
+ "id": "174a52bb-0974-b129-056f-cc58c6d727dd",
+ "meta": {
+  "versionId": "1",
+  "lastUpdated": "2026-11-26T21:37:00.656+00:00",
+  "profile": [
+   "http://hl7.org/fhir/us/core/StructureDefinition/us-core-medication"
+  ]
+ },
+ "code": {
+  "coding": [
+   {
+    "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+    "code": "313521",
+    "display": "tropicamide 5 MG/ML Ophthalmic Solution"
+   }
+  ],
+  "text": "tropicamide 5 MG/ML Ophthalmic Solution"
+ },
+ "status": "active"
+}

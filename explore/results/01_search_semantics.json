@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-11-27T21:26:52.899945+00:00",
+  "script": "explore/01_search_semantics.py",
+  "base_url": "http://localhost:8080/fhir",
+  "patient": {
+    "id": "90b1f375-e677-d4f9-b69c-4ff8367be90f",
+    "encounters_in_bundle": 642
+  },
+  "page_size_by__count": {
+    "None": {
+      "entries": 20,
+      "total_present": false
+    },
+    "50": {
+      "entries": 50,
+      "total_present": false
+    },
+    "200": {
+      "entries": 200,
+      "total_present": false
+    },
+    "1000": {
+      "entries": 1000,
+      "total_present": false
+    },
+    "5000": {
+      "entries": 5000,
+      "total_present": false
+    },
+    "20000": {
+      "entries": 20000,
+      "total_present": false
+    }
+  },
+  "total_with__total_accurate": 87900,
+  "observation_count_summary": 87900,
+  "next_link": {
+    "first_page_query": "Observation?_elements=id,code&_count=5&patient=Patient/<id>",
+    "next_url_params": {
+      "_getpages": [
+        "48cff322-1af4-463f-853a-ac9674f2ec4d"
+      ],
+      "_getpagesoffset": [
+        "5"
+      ],
+      "_count": [
+        "5"
+      ],
+      "_pretty": [
+        "true"
+      ],
+      "_bundletype": [
+        "searchset"
+      ],
+      "_elements": [
+        "code,id"
+      ]
+    },
+    "page1_resource_keys": [
+      "code",
+      "id",
+      "meta",
+      "resourceType"
+    ],
+    "page2_resource_keys": [
+      "code",
+      "id",
+      "meta",
+      "resourceType"
+    ],
+    "page2_has_SUBSETTED_tag": true
+  },
+  "paging_completeness": {
+    "pages": 30,
+    "ids_collected": 5884,
+    "distinct_ids": 5884,
+    "server_count": 5884
+  },
+  "include": {
+    "Encounter?_count=5&_include=service-provider,participant": {
+      "match": 5,
+      "include": 6
+    },
+    "Encounter?_count=5&_revinclude=Observation:encounter": {
+      "match": 5
+    },
+    "Encounter?_count=100&_revinclude=Observation:encounter": {
+      "match": 100,
+      "include": 1000
+    },
+    "observations_for_those_100_encounters_true_count": 1535,
+    "revinclude_page_has_next_link": true,
+    "page2_includes_for_page1_encounters": 0,
+    "revinclude_bundle_has_OperationOutcome": false,
+    "newest_30_encounters_included_vs_true": [
+      148,
+      148
+    ],
+    "newest_60_encounters_included_vs_true": [
+      592,
+      592
+    ]
+  },
+  "sort": {
+    "default_order_is_date_ascending": false,
+    "default_order_is_date_descending": false,
+    "default_first_three_starts": [
+      "1973-11-27T17:02:22-05:00",
+      "1982-01-11T17:02:22-05:00",
+      "1985-03-25T23:02:22-05:00"
+    ],
+    "_sort=-date_is_descending": true,
+    "_sort=-date_first_three": [
+      "2026-10-14T23:10:05-04:00",
+      "2026-09-14T21:42:58-04:00",
+      "2026-08-18T18:02:22-04:00"
+    ]
+  },
+  "date_search": {
+    "encounters": 642,
+    "with_end": 642,
+    "multi_day_encounter": {
+      "id": "90b1f375-e677-d4f9-8a46-7f45658a15ab",
+      "start": "1991-02-28T17:02:22-05:00",
+      "end": "1991-03-02T17:02:22-05:00",
+      "date=1991-02-28": false,
+      "date=1991-03-02": false,
+      "date=ge1991-03-02": true,
+      "date=lt1991-03-02": true,
+      "date=sa1991-02-28": false
+    },
+    "year_query": {
+      "query": "date=2021",
+      "server": 117,
+      "local_overlap_count": 117
+    }
+  }
+}

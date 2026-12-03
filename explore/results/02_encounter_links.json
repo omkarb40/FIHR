@@ -1,0 +1,366 @@
+{
+  "generated_at": "2026-11-27T21:28:22.081256+00:00",
+  "script": "explore/02_encounter_links.py",
+  "base_url": "http://localhost:8080/fhir",
+  "encounters": {
+    "total": 10760,
+    "with_diagnosis": 0,
+    "with_reasonReference": 0,
+    "with_reasonCode": 6656,
+    "missing_end": 0,
+    "with_no_linked_resources": 0,
+    "by_class": {
+      "AMB": 10084,
+      "IMP": 210,
+      "EMER": 343,
+      "HH": 99,
+      "VR": 24
+    },
+    "no_linked_resources_by_class": {}
+  },
+  "per_type": {
+    "Condition": {
+      "counts": {
+        "total": 5932,
+        "has_encounter": 5932,
+        "time_from_onsetDateTime": 5932,
+        "time_within_encounter": 5434,
+        "time_after_encounter_end": 498
+      },
+      "late_after_end": {
+        "n": 498,
+        "min_s": 548.0,
+        "median_s": 4435.0,
+        "p95_s": 7512294.0,
+        "max_s": 86051110.0,
+        "over_1_day": 51
+      },
+      "examples": {
+        "time_after_encounter_end": "Condition/63dda536-1707-532d-82dd-65bcb37beb4a 2023-03-02T01:17:03-05:00 vs end 2023-03-02T00:09:35-05:00"
+      }
+    },
+    "Observation": {
+      "counts": {
+        "total": 87900,
+        "has_encounter": 87900,
+        "time_from_effectiveDateTime": 87900,
+        "time_within_encounter": 83544,
+        "time_after_encounter_end": 4356
+      },
+      "late_after_end": {
+        "n": 4356,
+        "min_s": 297.0,
+        "median_s": 3070.0,
+        "p95_s": 7483.0,
+        "max_s": 56849044.0,
+        "over_1_day": 59
+      },
+      "examples": {
+        "time_after_encounter_end": "Observation/63dda536-1707-532d-8502-0745acd6728a 2023-03-02T00:45:27-05:00 vs end 2023-03-02T00:09:35-05:00"
+      }
+    },
+    "Procedure": {
+      "counts": {
+        "total": 21536,
+        "has_encounter": 21536,
+        "time_from_performedPeriod": 21536,
+        "time_within_encounter": 15881,
+        "time_after_encounter_end": 5655
+      },
+      "late_after_end": {
+        "n": 5655,
+        "min_s": 167.0,
+        "median_s": 2821.0,
+        "p95_s": 6464.0,
+        "max_s": 24275981.0,
+        "over_1_day": 2
+      },
+      "examples": {
+        "time_after_encounter_end": "Procedure/63dda536-1707-532d-a8e0-5185948ed17e 2023-03-02T00:21:51-05:00 vs end 2023-03-02T00:09:35-05:00"
+      }
+    },
+    "MedicationRequest": {
+      "counts": {
+        "total": 8435,
+        "has_encounter": 8435,
+        "time_from_authoredOn": 8435,
+        "time_within_encounter": 8315,
+        "time_after_encounter_end": 120
+      },
+      "late_after_end": {
+        "n": 120,
+        "min_s": 258300.0,
+        "median_s": 602417.0,
+        "p95_s": 1381500.0,
+        "max_s": 24275981.0,
+        "over_1_day": 120
+      },
+      "examples": {
+        "time_after_encounter_end": "MedicationRequest/21a32ed5-0f73-48a7-d62b-ae04e7fb1e08 2017-06-17T10:59:18-04:00 vs end 2017-06-07T11:03:59-04:00"
+      }
+    },
+    "MedicationAdministration": {
+      "counts": {
+        "total": 2999,
+        "has_encounter": 2999,
+        "time_from_effectiveDateTime": 2999,
+        "time_within_encounter": 2999
+      },
+      "late_after_end": null,
+      "examples": {}
+    },
+    "Immunization": {
+      "counts": {
+        "total": 2544,
+        "has_encounter": 2544,
+        "time_from_occurrenceDateTime": 2544,
+        "time_within_encounter": 2536,
+        "time_after_encounter_end": 8
+      },
+      "late_after_end": {
+        "n": 8,
+        "min_s": 602783.0,
+        "median_s": 603080.0,
+        "p95_s": 603900.0,
+        "max_s": 603900.0,
+        "over_1_day": 8
+      },
+      "examples": {
+        "time_after_encounter_end": "Immunization/f0b4bd01-5c91-5645-41a9-3758a5a91876 2021-07-15T01:05:54-04:00 vs end 2021-07-08T01:37:40-04:00"
+      }
+    },
+    "DiagnosticReport": {
+      "counts": {
+        "total": 20059,
+        "has_encounter": 20059,
+        "time_from_effectiveDateTime": 20059,
+        "time_within_encounter": 16085,
+        "time_after_encounter_end": 3974
+      },
+      "late_after_end": {
+        "n": 3974,
+        "min_s": 297.0,
+        "median_s": 3264.0,
+        "p95_s": 7196.0,
+        "max_s": 100560.0,
+        "over_1_day": 2
+      },
+      "examples": {
+        "time_after_encounter_end": "DiagnosticReport/63dda536-1707-532d-53eb-74f9e2b714b6 2023-03-02T00:45:27-05:00 vs end 2023-03-02T00:09:35-05:00"
+      }
+    },
+    "DocumentReference": {
+      "counts": {
+        "total": 10760,
+        "has_encounter": 10760,
+        "time_from_date": 10760,
+        "time_within_encounter": 10760
+      },
+      "late_after_end": null,
+      "examples": {}
+    },
+    "AllergyIntolerance": {
+      "counts": {
+        "total": 167,
+        "no_encounter": 167
+      },
+      "late_after_end": null,
+      "examples": {
+        "no_encounter": "AllergyIntolerance/63dda536-1707-532d-50df-056570cadb04"
+      }
+    },
+    "CarePlan": {
+      "counts": {
+        "total": 532,
+        "has_encounter": 532,
+        "time_from_period": 532,
+        "time_within_encounter": 531,
+        "time_after_encounter_end": 1
+      },
+      "late_after_end": {
+        "n": 1,
+        "min_s": 258300.0,
+        "median_s": 258300.0,
+        "p95_s": 258300.0,
+        "max_s": 258300.0,
+        "over_1_day": 1
+      },
+      "examples": {
+        "time_after_encounter_end": "CarePlan/7e1c55a4-77c2-2e9e-f032-1b460a08a586 2013-05-05T14:51:18-04:00 vs end 2013-05-02T15:06:18-04:00"
+      }
+    },
+    "CareTeam": {
+      "counts": {
+        "total": 532,
+        "has_encounter": 532,
+        "time_from_period": 532,
+        "time_within_encounter": 531,
+        "time_after_encounter_end": 1
+      },
+      "late_after_end": {
+        "n": 1,
+        "min_s": 258300.0,
+        "median_s": 258300.0,
+        "p95_s": 258300.0,
+        "max_s": 258300.0,
+        "over_1_day": 1
+      },
+      "examples": {
+        "time_after_encounter_end": "CareTeam/ea90a9a5-4664-ff74-5dd0-72742cf53bea 2013-05-05T14:51:18-04:00 vs end 2013-05-02T15:06:18-04:00"
+      }
+    },
+    "ImagingStudy": {
+      "counts": {
+        "total": 185,
+        "has_encounter": 185,
+        "time_from_started": 185,
+        "time_within_encounter": 185
+      },
+      "late_after_end": null,
+      "examples": {}
+    },
+    "Device": {
+      "counts": {
+        "total": 232,
+        "no_encounter": 232
+      },
+      "late_after_end": null,
+      "examples": {
+        "no_encounter": "Device/f20a7e56-0272-8a18-a73c-70718a40d3ba"
+      }
+    },
+    "SupplyDelivery": {
+      "counts": {
+        "total": 1265,
+        "no_encounter": 1265
+      },
+      "late_after_end": null,
+      "examples": {
+        "no_encounter": "SupplyDelivery/f20a7e56-0272-8a18-94a7-d533311e33c5"
+      }
+    }
+  },
+  "diagnostic_report_results": {
+    "total": 20059,
+    "with_result": 9299,
+    "result_refs": 58926,
+    "result_refs_missing_observation": 0,
+    "result_obs_in_other_encounter": 0
+  },
+  "most_extreme_after_end": {
+    "Condition": [
+      {
+        "resource": "Condition/854c8dbe-5d46-1948-7f20-614b49ee41a1",
+        "what": "Suspected disease caused by Severe acute respiratory coronavirus 2 (situation)",
+        "onsetDateTime": "2020-12-11T23:29:04-05:00",
+        "encounter_type": "Encounter for check up (procedure)",
+        "encounter_class": "AMB",
+        "encounter_period": {
+          "start": "2018-03-22T00:29:04-04:00",
+          "end": "2018-03-22T01:23:54-04:00"
+        },
+        "days_after_end": 995
+      },
+      {
+        "resource": "Condition/ce3aa9e7-ec7d-70f9-253a-7a5df10ab68b",
+        "what": "Acute infective cystitis (disorder)",
+        "onsetDateTime": "1984-06-02T14:51:18-04:00",
+        "encounter_type": "General examination of patient (procedure)",
+        "encounter_class": "AMB",
+        "encounter_period": {
+          "start": "1982-11-25T13:51:18-05:00",
+          "end": "1982-11-25T14:26:49-05:00"
+        },
+        "days_after_end": 554
+      },
+      {
+        "resource": "Condition/61f55bde-34ee-edf4-dbe4-96ac1c32f692",
+        "what": "Acute infective cystitis (disorder)",
+        "onsetDateTime": "2023-03-15T01:24:51-04:00",
+        "encounter_type": "Encounter for check up (procedure)",
+        "encounter_class": "AMB",
+        "encounter_period": {
+          "start": "2022-04-27T01:24:51-04:00",
+          "end": "2022-04-27T01:39:51-04:00"
+        },
+        "days_after_end": 321
+      }
+    ],
+    "Observation": [
+      {
+        "resource": "Observation/1a93b4ff-16da-f49e-0c5e-0b81238f58d8",
+        "what": "Pregnancy status",
+        "effectiveDateTime": "2025-09-29T17:05:07-04:00",
+        "encounter_type": "General examination of patient (procedure)",
+        "encounter_class": "AMB",
+        "encounter_period": {
+          "start": "2023-12-11T16:05:07-05:00",
+          "end": "2023-12-11T16:41:03-05:00"
+        },
+        "days_after_end": 657
+      },
+      {
+        "resource": "Observation/c66d7dc1-7d56-0444-e045-7e8184e58b78",
+        "what": "Pregnancy status",
+        "effectiveDateTime": "2019-08-13T11:24:14-04:00",
+        "encounter_type": "Encounter for check up (procedure)",
+        "encounter_class": "AMB",
+        "encounter_period": {
+          "start": "2018-01-09T10:24:14-05:00",
+          "end": "2018-01-09T11:55:53-05:00"
+        },
+        "days_after_end": 580
+      },
+      {
+        "resource": "Observation/8649d972-aee9-3ed8-0019-f01388cd6b54",
+        "what": "Pregnancy status",
+        "effectiveDateTime": "2024-11-18T17:58:31-05:00",
+        "encounter_type": "Consultation for treatment (procedure)",
+        "encounter_class": "AMB",
+        "encounter_period": {
+          "start": "2023-09-27T18:58:31-04:00",
+          "end": "2023-09-27T19:13:31-04:00"
+        },
+        "days_after_end": 417
+      }
+    ],
+    "MedicationRequest": [
+      {
+        "resource": "MedicationRequest/2957a1e4-861e-e50d-efa8-56d3d7a2b38b",
+        "what": "Ibuprofen 400 MG Oral Tablet [Ibu]",
+        "authoredOn": "2017-02-28T00:51:01-05:00",
+        "encounter_type": "Encounter for check up (procedure)",
+        "encounter_class": "AMB",
+        "encounter_period": {
+          "start": "2016-05-23T01:49:01-04:00",
+          "end": "2016-05-23T02:31:20-04:00"
+        },
+        "days_after_end": 280
+      },
+      {
+        "resource": "MedicationRequest/2957a1e4-861e-e50d-6850-bcd026d324a3",
+        "what": "24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet",
+        "authoredOn": "2017-02-28T00:51:01-05:00",
+        "encounter_type": "Encounter for check up (procedure)",
+        "encounter_class": "AMB",
+        "encounter_period": {
+          "start": "2016-05-23T01:49:01-04:00",
+          "end": "2016-05-23T02:31:20-04:00"
+        },
+        "days_after_end": 280
+      },
+      {
+        "resource": "MedicationRequest/870d970a-435f-0a79-de20-0b3d4d0c88e6",
+        "what": "insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]",
+        "authoredOn": "2022-06-17T10:33:01-04:00",
+        "encounter_type": "Follow-up encounter (procedure)",
+        "encounter_class": "AMB",
+        "encounter_period": {
+          "start": "2022-06-01T10:33:01-04:00",
+          "end": "2022-06-01T10:48:01-04:00"
+        },
+        "days_after_end": 15
+      }
+    ]
+  }
+}

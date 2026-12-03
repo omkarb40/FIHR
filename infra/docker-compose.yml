@@ -1,0 +1,49 @@
+# HAPI FHIR R4 (JPA starter) + Postgres 16 with a persistent named volume.
+# Versions pinned; see DECISIONS.md D-001/D-002. Both images publish native arm64 manifests.
+name: fhir-agent
+
+services:
+  hapi:
+    image: hapiproject/hapi:v8.12.0-2
+    container_name: fhir-agent-hapi
+    restart: unless-stopped
+    environment:
+      SPRING_DATASOURCE_URL: "jdbc:postgresql://db:5432/hapi"
+      SPRING_DATASOURCE_USERNAME: "${POSTGRES_USER:-hapi}"
+      SPRING_DATASOURCE_PASSWORD: "${POSTGRES_PASSWORD:-hapi_local_only}"
+      SPRING_DATASOURCE_DRIVER_CLASS_NAME: "org.postgresql.Driver"
+      # application.yaml reads ${HIBERNATE_DIALECT} and defaults to the H2 dialect, so this is required.
+      HIBERNATE_DIALECT: "ca.uhn.fhir.jpa.model.dialect.HapiFhirPostgresDialect"
+    ports:
+      # Bound to localhost only: the FHIR server has no auth. Access control lives in the MCP server.
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      # Distroless image has no curl/wget; upstream ships a HealthCheck class probing /actuator/health.
+      test: ["CMD", "java", "-cp", "/app", "HealthCheck"]
+      interval: 15s
+      timeout: 10s
+      start_period: 180s
+      retries: 10
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:16-alpine
+    container_name: fhir-agent-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: "hapi"
+      POSTGRES_USER: "${POSTGRES_USER:-hapi}"
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-hapi_local_only}"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d hapi"]
+      interval: 5s
+      timeout: 5s
+      start_period: 10s
+      retries: 10
+    volumes:
+      - hapi-pgdata:/var/lib/postgresql/data
+
+volumes:
+  hapi-pgdata:

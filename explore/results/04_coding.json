@@ -1,0 +1,465 @@
+{
+  "generated_at": "2026-11-27T21:29:04.580399+00:00",
+  "script": "explore/04_coding.py",
+  "base_url": "http://localhost:8080/fhir",
+  "elements": {
+    "Condition.code": {
+      "concepts": 5932,
+      "systems": {
+        "http://snomed.info/sct": 5826,
+        "http://hl7.org/fhir/sid/icd-10": 106
+      },
+      "codings_per_concept": {
+        "1": 5932
+      },
+      "distinct_codes": 280,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {
+        "finding": 2591,
+        "disorder": 1622,
+        "situation": 1306,
+        "<no tag>": 271,
+        "morphologic abnormality": 31,
+        "person": 5
+      }
+    },
+    "Observation.code": {
+      "concepts": 87900,
+      "systems": {
+        "http://loinc.org": 88369,
+        "http://snomed.info/sct": 134
+      },
+      "codings_per_concept": {
+        "1": 87297,
+        "2": 603
+      },
+      "distinct_codes": 232,
+      "codes_with_multiple_displays": 2,
+      "multiple_display_examples": {
+        "http://loinc.org|85354-9": {
+          "Blood pressure panel with all children optional": 2281,
+          "Blood Pressure panel with all children optional": 12
+        },
+        "http://loinc.org|6299-2": {
+          "Urea nitrogen [Mass/volume] in Blood": 1646,
+          "Urea Nitrogen [Mass/volume] in Blood": 82
+        }
+      },
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {
+        "observable entity": 134
+      }
+    },
+    "Observation.valueCodeableConcept": {
+      "concepts": 15270,
+      "systems": {
+        "http://snomed.info/sct": 14751,
+        "http://loinc.org": 519
+      },
+      "codings_per_concept": {
+        "1": 15270
+      },
+      "distinct_codes": 85,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {
+        "finding": 12337,
+        "qualifier value": 2336,
+        "<no tag>": 52,
+        "disorder": 21,
+        "situation": 5
+      }
+    },
+    "Observation.category": {
+      "concepts": 87900,
+      "systems": {
+        "http://terminology.hl7.org/CodeSystem/observation-category": 87900
+      },
+      "codings_per_concept": {
+        "1": 87900
+      },
+      "distinct_codes": 8,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {}
+    },
+    "Procedure.code": {
+      "concepts": 21536,
+      "systems": {
+        "http://snomed.info/sct": 19848,
+        "http://www.ada.org/cdt": 1688
+      },
+      "codings_per_concept": {
+        "1": 21536
+      },
+      "distinct_codes": 380,
+      "codes_with_multiple_displays": 33,
+      "multiple_display_examples": {
+        "http://www.ada.org/cdt|D0120": {
+          "periodic oral evaluation  established patient": 108,
+          "periodic oral evaluation - established patient": 7
+        },
+        "http://www.ada.org/cdt|D1110": {
+          "prophylaxis  adult": 80,
+          "prophylaxis - adult": 4
+        },
+        "http://www.ada.org/cdt|D0150": {
+          "comprehensive oral evaluation  new or established patient": 34,
+          "comprehensive oral evaluation - new or established patient": 4
+        },
+        "http://www.ada.org/cdt|D4341": {
+          "periodontal scaling and root planing  four or more teeth per quadrant": 10,
+          "periodontal scaling and root planing - four or more teeth per quadrant": 7
+        },
+        "http://www.ada.org/cdt|D7140": {
+          "extraction erupted tooth or exposed root elevation and/or forceps removal": 44,
+          "extraction, erupted tooth or exposed root (elevation and/or forceps removal)": 153
+        }
+      },
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {
+        "procedure": 17696,
+        "<no tag>": 2107,
+        "observable entity": 35,
+        "physical object": 8,
+        "finding": 2
+      }
+    },
+    "Procedure.reasonCode": {
+      "concepts": 5,
+      "systems": {
+        "http://snomed.info/sct": 5
+      },
+      "codings_per_concept": {
+        "1": 5
+      },
+      "distinct_codes": 2,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {
+        "disorder": 5
+      }
+    },
+    "MedicationRequest.medicationCodeableConcept": {
+      "concepts": 5436,
+      "systems": {
+        "http://www.nlm.nih.gov/research/umls/rxnorm": 5436
+      },
+      "codings_per_concept": {
+        "1": 5436
+      },
+      "distinct_codes": 113,
+      "codes_with_multiple_displays": 2,
+      "multiple_display_examples": {
+        "http://www.nlm.nih.gov/research/umls/rxnorm|243670": {
+          "aspirin 81 MG Oral Tablet": 8,
+          "Aspirin 81 MG Oral Tablet": 1
+        },
+        "http://www.nlm.nih.gov/research/umls/rxnorm|1049221": {
+          "Acetaminophen 325 MG / oxyCODONE Hydrochloride 5 MG Oral Tablet": 7,
+          "Acetaminophen 325 MG / Oxycodone Hydrochloride 5 MG Oral Tablet": 1
+        }
+      },
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {}
+    },
+    "MedicationRequest.reasonCode": {
+      "concepts": 729,
+      "systems": {
+        "http://snomed.info/sct": 729
+      },
+      "codings_per_concept": {
+        "1": 729
+      },
+      "distinct_codes": 4,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {
+        "disorder": 729
+      }
+    },
+    "Immunization.vaccineCode": {
+      "concepts": 2544,
+      "systems": {
+        "http://hl7.org/fhir/sid/cvx": 2544
+      },
+      "codings_per_concept": {
+        "1": 2544
+      },
+      "distinct_codes": 22,
+      "codes_with_multiple_displays": 2,
+      "multiple_display_examples": {
+        "http://hl7.org/fhir/sid/cvx|115": {
+          "Tdap": 22,
+          "tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine, adsorbed": 1
+        },
+        "http://hl7.org/fhir/sid/cvx|114": {
+          "meningococcal MCV4P": 60,
+          "meningococcal polysaccharide (groups A, C, Y and W-135) diphtheria toxoid conjugate vaccine (MCV4P)": 2
+        }
+      },
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {}
+    },
+    "AllergyIntolerance.code": {
+      "concepts": 167,
+      "systems": {
+        "http://snomed.info/sct": 152,
+        "http://www.nlm.nih.gov/research/umls/rxnorm": 15
+      },
+      "codings_per_concept": {
+        "1": 167
+      },
+      "distinct_codes": 19,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {
+        "substance": 94,
+        "organism": 30,
+        "finding": 28
+      }
+    },
+    "Encounter.type": {
+      "concepts": 10760,
+      "systems": {
+        "http://snomed.info/sct": 10760
+      },
+      "codings_per_concept": {
+        "1": 10760
+      },
+      "distinct_codes": 50,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {
+        "procedure": 9703,
+        "<no tag>": 593,
+        "environment": 438,
+        "qualifier value": 25,
+        "disorder": 1
+      }
+    },
+    "Encounter.reasonCode": {
+      "concepts": 6656,
+      "systems": {
+        "http://snomed.info/sct": 6656
+      },
+      "codings_per_concept": {
+        "1": 6656
+      },
+      "distinct_codes": 117,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {
+        "disorder": 4794,
+        "finding": 904,
+        "procedure": 488,
+        "<no tag>": 316,
+        "situation": 99,
+        "morphologic abnormality": 31,
+        "substance": 24
+      }
+    },
+    "Encounter.class": {
+      "concepts": 10760,
+      "systems": {
+        "http://terminology.hl7.org/CodeSystem/v3-ActCode": 10760
+      },
+      "codings_per_concept": {
+        "1": 10760
+      },
+      "distinct_codes": 5,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {}
+    },
+    "DiagnosticReport.code": {
+      "concepts": 20059,
+      "systems": {
+        "http://loinc.org": 30819
+      },
+      "codings_per_concept": {
+        "1": 9299,
+        "2": 10760
+      },
+      "distinct_codes": 34,
+      "codes_with_multiple_displays": 2,
+      "multiple_display_examples": {
+        "http://loinc.org|51990-0": {
+          "Basic metabolic panel - Blood": 1140,
+          "Basic Metabolic Panel - Blood": 69
+        },
+        "http://loinc.org|24321-2": {
+          "Basic metabolic 2000 panel - Serum or Plasma": 738,
+          "Basic Metabolic 2000 Panel - Serum or Plasma": 13
+        }
+      },
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {}
+    },
+    "DiagnosticReport.category": {
+      "concepts": 15911,
+      "systems": {
+        "http://terminology.hl7.org/CodeSystem/v2-0074": 5151,
+        "http://loinc.org": 21520
+      },
+      "codings_per_concept": {
+        "1": 5151,
+        "2": 10760
+      },
+      "distinct_codes": 3,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {}
+    },
+    "CarePlan.category": {
+      "concepts": 1064,
+      "systems": {
+        "http://hl7.org/fhir/us/core/CodeSystem/careplan-category": 532,
+        "http://snomed.info/sct": 532
+      },
+      "codings_per_concept": {
+        "1": 1064
+      },
+      "distinct_codes": 34,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {
+        "<no tag>": 191,
+        "record artifact": 187,
+        "procedure": 154
+      }
+    },
+    "Device.type": {
+      "concepts": 232,
+      "systems": {
+        "http://snomed.info/sct": 232
+      },
+      "codings_per_concept": {
+        "1": 232
+      },
+      "distinct_codes": 20,
+      "codes_with_multiple_displays": 0,
+      "multiple_display_examples": {},
+      "text_differs_from_first_display": 0,
+      "snomed_semantic_tags": {
+        "physical object": 232
+      }
+    }
+  },
+  "observation_values": {
+    "value_types": {
+      "valueQuantity": 68610,
+      "component": 3931,
+      "valueCodeableConcept": 15270,
+      "valueString": 89
+    },
+    "quantity_unit_systems": {
+      "http://unitsofmeasure.org": 68610
+    },
+    "loinc_codes_with_multiple_units": {
+      "788-0 Erythrocyte [DistWidth] in Blood by Automated count": {
+        "fL": 439,
+        "%": 70
+      },
+      "33914-3 Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M": {
+        "mL/min": 592,
+        "mL/min/{1.73_m2}": 1035
+      },
+      "6768-6 Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma": {
+        "U/L": 578,
+        "[iU]/L": 2
+      },
+      "1742-6 Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma": {
+        "U/L": 578,
+        "[iU]/L": 2
+      },
+      "1920-8 Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma": {
+        "U/L": 578,
+        "[iU]/L": 2
+      },
+      "89579-7 Troponin I.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method": {
+        "pg/mL": 31,
+        "ng/L": 5
+      },
+      "5811-5 Specific gravity of Urine by Test strip": {
+        "{nominal}": 1127,
+        "{SG}": 34
+      },
+      "5803-2 pH of Urine by Test strip": {
+        "pH": 1127,
+        "[pH]": 34
+      },
+      "10834-0 Globulin [Mass/volume] in Serum by calculation": {
+        "g/L": 506,
+        "g/dL": 2
+      }
+    }
+  },
+  "conditions": {
+    "clinicalStatus": {
+      "resolved": 4337,
+      "active": 1595
+    },
+    "verificationStatus": {
+      "confirmed": 5932
+    },
+    "category": {
+      "encounter-diagnosis": 5932
+    },
+    "has_abatement": 4337,
+    "active_by_semantic_tag": {
+      "finding": 853,
+      "disorder": 542,
+      "situation": 189,
+      "person": 5,
+      "<no tag>": 6
+    },
+    "top_active_findings": {
+      "Stress (finding)": 86,
+      "Full-time employment (finding)": 84,
+      "Body mass index 30+ - obesity (finding)": 82,
+      "Received higher education (finding)": 77,
+      "Prediabetes (finding)": 66,
+      "Educated to high school level (finding)": 43,
+      "Chronic pain (finding)": 34,
+      "Has a criminal record (finding)": 34,
+      "Social isolation (finding)": 33,
+      "Risk activity involvement (finding)": 33
+    }
+  },
+  "two_coding_pairs": {
+    "Observation": {
+      "loinc.org|8310-5 Body temperature + loinc.org|8331-1 Oral temperature": 191,
+      "loinc.org|2708-6 Oxygen saturation in Arterial blood + loinc.org|59408-5 Oxygen saturation in Arterial blood by Pulse oximetry": 121,
+      "sct|413077008 LogMAR visual acuity left eye (observable entity) + loinc.org|98498-9 Visual acuity uncorrected Left eye": 67,
+      "sct|413078003 LogMAR visual acuity right eye (observable entity) + loinc.org|98499-7 Visual acuity uncorrected Right eye": 67,
+      "loinc.org|79893-4 Left eye Intraocular pressure + loinc.org|41633001 Intraocular pressure (observable entity)": 67,
+      "loinc.org|79892-6 Right eye Intraocular pressure + loinc.org|41633001 Intraocular pressure (observable entity)": 67
+    },
+    "DiagnosticReport": {
+      "loinc.org|34117-2 History and physical note + loinc.org|51847-2 Evaluation + Plan note": 10760
+    }
+  },
+  "condition_icd10_example": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10",
+        "code": "K08.3",
+        "display": "Retained dental root"
+      }
+    ],
+    "text": "Retained dental root"
+  }
+}

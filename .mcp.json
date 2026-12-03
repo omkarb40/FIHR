@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "fhir-scoped": {
+      "type": "stdio",
+      "command": "${CLAUDE_PROJECT_DIR:-.}/.venv/bin/python",
+      "args": ["-m", "fhir_agent.mcp_server"],
+      "env": {
+        "FHIR_BASE_URL": "${FHIR_BASE_URL:-http://localhost:8080/fhir}",
+        "FHIR_MCP_GRANT_TOKEN": "${FHIR_MCP_GRANT_TOKEN:-}"
+      }
+    }
+  }
+}
